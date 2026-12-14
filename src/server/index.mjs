@@ -430,5 +430,7 @@ const server=http.createServer(async(req,res)=>{
 const pathname=decodeURIComponent(url.pathname);const relative=normalize(pathname==='/'?'index.html':pathname.slice(1)),localRelative=relative.split(sep).join('/').toLowerCase();if(isAbsolute(relative)||relative==='..'||relative.startsWith('..'+sep))return send(res,403,{error:'Invalid path.'});if(localRelative==='data'||localRelative.startsWith('data/'))return send(res,404,{error:'Not found.'});let target;if(localRelative==='index.html')target=join(ROOT,'index.html');else if(localRelative.startsWith('src/web/')){const webRelative=normalize(relative.slice('src/web/'.length));if(isAbsolute(webRelative)||webRelative==='..'||webRelative.startsWith('..'+sep))return send(res,403,{error:'Invalid path.'});target=join(WEB_ROOT,webRelative);}else return send(res,404,{error:'Not found.'});if(!existsSync(target)||!statSync(target).isFile())return send(res,404,{error:'Not found.'});res.writeHead(200,{'content-type':mime[extname(target)]||'application/octet-stream','cache-control':'no-cache'});res.end(readFileSync(target));
   }catch(e){if(res.headersSent){res.destroy(e);return;}send(res,400,{error:e.message||'Request failed.'});}
 });
-server.listen(PORT,'127.0.0.1',()=>console.log(`YAFRA Operating System ready at http://127.0.0.1:${PORT}`));
+// Local-only binding; Render requires 0.0.0.0.
+// server.listen(PORT,'127.0.0.1',()=>console.log(`YAFRA Operating System ready at http://127.0.0.1:${PORT}`));
+server.listen(PORT,'0.0.0.0',()=>console.log(`YAFRA Operating System ready on port ${PORT}`));
 process.on('SIGINT',()=>{server.close(()=>{db.close();process.exit(0);});});

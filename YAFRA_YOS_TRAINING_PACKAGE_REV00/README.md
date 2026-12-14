@@ -18,6 +18,8 @@ Prepared 14 December 2026 from the verified YOS Phase 1A application.
 
 The two MP4 training videos are **not produced**. This environment has no voice generation, full-screen recording or video editing. The package contains the complete narration scripts, SRT subtitles, chapter timecodes and diagrams needed to record them. No video file is claimed.
 
+The user script is about 3,500 words of narration (roughly one hour of speech). The administrator script is about 2,900 words (roughly 55 minutes). The requested 120 to 180 minute runtime comes from adding live screen demonstration, exercises and pauses during recording. Plan a shot list per chapter and record the demonstrations against the supplied scripts.
+
 ## Screenshot status
 
 The local browser panel captures at a reduced size. No screenshot in this package is print quality, and the guides do not depend on screenshots. They use exact screen labels, field tables and procedures.

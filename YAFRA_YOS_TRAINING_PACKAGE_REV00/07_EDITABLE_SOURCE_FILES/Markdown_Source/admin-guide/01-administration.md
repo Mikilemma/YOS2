@@ -762,8 +762,8 @@ Rules:
 
 - Only Technical Director, General Manager and Superadministrator manage releases.
 - The proposer and approver are separate unless the approver is a Superadministrator.
-- The effective date cannot be in the past.
-- A future release becomes applicable on its business date.
+- A future release becomes applicable on its business date. A past date applies immediately after approval; use it only to correct a documented error.
+- The business date is checked in the configured time zone.
 - New offers use the current release.
 - Existing drafts keep their release until refreshed with a reason.
 - Approved offers are frozen.

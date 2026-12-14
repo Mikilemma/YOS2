@@ -48,7 +48,8 @@ const buildGuide = (meta, markdown, pdfPath, docxPath) => {
   write(pdfPath, pdf);
   write(docxPath, buildDocx(meta, blocks));
   const index = new Map();
-  for (const entry of pdf.headings || []) if (entry.level === 1) index.set(entry.text.replace(/^\d+\.\s*/, '').trim(), entry.page);
+  const put = (text, page) => { const key = text.replace(/^\d+(?:\.\d+)*\.?\s*/, '').trim(); if (key && !index.has(key)) index.set(key, page); };
+  for (const entry of pdf.headings || []) put(entry.text, entry.page);
   return {pdf, pages: pdf.headings, index};
 };
 
@@ -138,10 +139,17 @@ const chapterTime = title => {
   const found = [...userNarr.chapters, ...adminNarr.chapters].find(([, text]) => text.toLowerCase().includes(title.toLowerCase()));
   return found ? found[0] : 'Not covered';
 };
+const sectionKey = value => value.replace(/^\d+(?:\.\d+)*\.?\s*/, '').trim();
+const findPage = (index, title) => {
+  const key = sectionKey(title);
+  if (index.has(key)) return index.get(key);
+  for (const [label, page] of index) if (label.startsWith(key)) return page;
+  return '';
+};
 for (const [id, module, submodule, feature, role, prerequisite, workflow, ug, ag, limitations, status] of features) {
-  const ugPage = user.index.get(ug.replace(/^\d+\.\s*/, '').trim()) || user.index.get(ug.replace(/^\d+\.\s+/, '').split(':')[0].trim()) || '';
-  const agPage = admin.index.get(ag.replace(/^\d+\.\s*/, '').trim()) || '';
-  featureRows.push([id, module, submodule, feature, role, prerequisite, workflow, 'Yes', 'Yes', 'Not recorded', '', '', ugPage ? `p. ${ugPage}` : `See ${ug}`, agPage ? `p. ${agPage}` : `See ${ag}`, limitations, status]);
+  const ugPage = ug.startsWith('Not applicable') ? '' : findPage(user.index, ug);
+  const agPage = findPage(admin.index, ag);
+  featureRows.push([id, module, submodule, feature, role, prerequisite, workflow, 'Yes', 'Yes', 'Not recorded', '', '', ugPage ? `p. ${ugPage}` : (ug.startsWith('Not applicable') ? 'Not applicable' : `See ${ug}`), agPage ? `p. ${agPage}` : `See ${ag}`, limitations, status]);
 }
 write(`${ROOT}/06_QUALITY_ASSURANCE/Feature_Coverage_Matrix_REV00.xlsx`, buildXlsx([{name: 'Coverage', rows: featureRows}]));
 write(`${ROOT}/06_QUALITY_ASSURANCE/Permission_Matrix_REV00.xlsx`, buildXlsx([{name: 'Permissions', rows: permissionMatrix}]));
@@ -220,6 +228,8 @@ Prepared ${DATE} from the verified YOS Phase 1A application.
 ## Video status
 
 The two MP4 training videos are **not produced**. This environment has no voice generation, full-screen recording or video editing. The package contains the complete narration scripts, SRT subtitles, chapter timecodes and diagrams needed to record them. No video file is claimed.
+
+The user script is about 3,500 words of narration (roughly one hour of speech). The administrator script is about 2,900 words (roughly 55 minutes). The requested 120 to 180 minute runtime comes from adding live screen demonstration, exercises and pauses during recording. Plan a shot list per chapter and record the demonstrations against the supplied scripts.
 
 ## Screenshot status
 
