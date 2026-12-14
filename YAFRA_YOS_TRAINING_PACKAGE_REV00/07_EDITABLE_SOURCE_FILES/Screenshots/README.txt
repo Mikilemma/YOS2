@@ -1,0 +1,1 @@
+No print-quality screenshots are included. The local browser panel captured at reduced size. Use the application and the field tables in the guides for the recording session.

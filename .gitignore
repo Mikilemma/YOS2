@@ -1,0 +1,25 @@
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+data/uat/
+
+# Dependencies
+node_modules/
+.venv/
+
+# Environment and secrets
+.env
+
+# Build output
+dist/
+build/
+
+# OS / editor noise
+.DS_Store
+.vscode/
+
+# Documents and PDFs
+*.pdf
+documents/
+docs/
+files/

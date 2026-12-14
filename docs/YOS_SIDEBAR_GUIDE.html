@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>YOS Sidebar Guide</title>
+  <style>
+    @page { size: A4; margin: 17mm 16mm 16mm; }
+    @page { @bottom-right { content: "YOS Sidebar Guide  |  " counter(page); color: #66757a; font: 8pt Arial, sans-serif; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #1c2831; background: white; font: 10pt/1.43 Arial, Helvetica, sans-serif; }
+    h1,h2,h3,p,ul { margin-top: 0; }
+    h1 { font-size: 34pt; line-height: 1.05; margin-bottom: 12mm; letter-spacing: -.02em; }
+    h2 { font-size: 18pt; margin-bottom: 4mm; }
+    h3 { font-size: 11.5pt; margin: 0 0 2mm; }
+    p { margin-bottom: 2.5mm; }
+    ul { margin: 2mm 0 0; padding-left: 5mm; }
+    li { margin-bottom: 1mm; }
+    .brand { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #a2c617; padding-bottom: 4mm; margin-bottom: 8mm; }
+    .brand strong { font-size: 14pt; letter-spacing: .09em; }
+    .brand small { font-size: 8pt; color: #65747a; }
+    .eyebrow { color: #6d880c; font-size: 9pt; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; margin-bottom: 5mm; }
+    .cover { min-height: 245mm; break-after: page; }
+    .cover-lede { max-width: 148mm; font-size: 15pt; color: #4e6067; line-height: 1.4; margin-bottom: 12mm; }
+    .accent { width: 31mm; height: 3mm; background: #a2c617; margin-bottom: 12mm; }
+    .cover-panel { padding: 7mm; border-radius: 4mm; background: #f2f6e7; border-left: 3mm solid #a2c617; }
+    .cover-panel p { margin: 0 0 3mm; }
+    .cover-panel p:last-child { margin-bottom: 0; }
+    .cover-meta { margin-top: 26mm; display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; color: #607076; font-size: 9pt; }
+    .cover-meta b { display: block; color: #1c2831; font-size: 9pt; margin-bottom: 1mm; }
+    .group { break-before: page; }
+    .group:first-of-type { break-before: auto; }
+    .group-intro { color: #52636a; font-size: 10pt; max-width: 165mm; margin-bottom: 6mm; }
+    .group-count { float: right; color: #809096; font-size: 9pt; font-weight: normal; }
+    .menu-card { break-inside: avoid; border: 1px solid #dce3e2; border-radius: 3mm; padding: 4.5mm 5mm; margin-bottom: 4mm; }
+    .menu-card h3 { display: flex; gap: 3mm; align-items: baseline; }
+    .menu-card h3 span { color: #74900e; font-size: 9pt; }
+    .menu-card p { color: #45575e; }
+    .menu-card .details { display: grid; grid-template-columns: 27mm 1fr; gap: 2mm; font-size: 9pt; line-height: 1.35; }
+    .menu-card .details + .details { margin-top: 2mm; }
+    .details b { color: #1c2831; }
+    .details span { color: #53636a; }
+    .note { break-inside: avoid; background: #f5f7f6; border-left: 2mm solid #82949b; padding: 4mm 5mm; margin: 5mm 0; color: #4b5c62; font-size: 9pt; }
+    .menu-table { width: 100%; border-collapse: collapse; margin-top: 6mm; font-size: 9pt; }
+    .menu-table th { text-align: left; background: #1c2831; color: white; padding: 3mm; }
+    .menu-table td { border-bottom: 1px solid #dce3e2; padding: 3mm; vertical-align: top; }
+    .menu-table tr:nth-child(even) td { background: #f7f9f5; }
+    .section-rule { height: 1px; background: #dce3e2; margin: 5mm 0 6mm; }
+    .small { font-size: 8.5pt; color: #64747a; }
+    @media screen { body { max-width: 210mm; margin: auto; padding: 17mm 16mm; box-shadow: 0 0 25px #cbd1d0; } }
+  </style>
+</head>
+<body>
+  <section class="cover">
+    <div class="brand"><strong>YAFRA</strong><small>OPERATING SYSTEM / PHASE 1A</small></div>
+    <div class="eyebrow">Navigation reference</div>
+    <h1>YOS<br>Sidebar Guide</h1>
+    <div class="accent"></div>
+    <p class="cover-lede">A practical guide to each left-side menu, the records it contains, and the actions available to different roles.</p>
+    <div class="cover-panel">
+      <p><b>How to use this guide</b></p>
+      <p>Start with the menu group, then use the item descriptions to find the right screen. Buttons and records depend on your account role and project assignments.</p>
+      <p>Configuration has its own four-part menu for authority and cost, purchase approvals, revenue targets, and catalogs and rates.</p>
+    </div>
+    <div class="cover-meta">
+      <div><b>Audience</b>Project, Civil, Mechanical, Supply, Finance and system administrators</div>
+      <div><b>Edition</b>12 December 2026 / local YOS application</div>
+    </div>
+  </section>
+
+  <section class="group">
+    <div class="brand"><strong>YAFRA</strong><small>SIDEBAR GUIDE</small></div>
+    <div class="eyebrow">Workspace</div>
+    <h2>Start and manage projects <span class="group-count">2 menus</span></h2>
+    <p class="group-intro">The top of the sidebar gives a company or assigned-project view before you move into daily operations.</p>
+    <article class="menu-card"><h3><span>01</span> Overview</h3><p>The landing dashboard for a quick view of projects and current work.</p><div class="details"><b>Contains</b><span>Project and financial summary cards, progress and activity views, and current action indicators derived from saved records.</span></div><div class="details"><b>Use it for</b><span>Checking what needs attention before opening a source record or detailed report.</span></div></article>
+    <article class="menu-card"><h3><span>02</span> Projects</h3><p>The project register and contract source for operations and reporting.</p><div class="details"><b>Contains</b><span>Project status and assignments, category and scope, contract dates and terms, BOQ lines with specifications, responsibility and supply matrices, approved changes, progress, and project files.</span></div><div class="details"><b>Use it for</b><span>Registering an active project when your role is configured to do so; reviewing BOQ execution; making reasoned corrections and approved amendments.</span></div></article>
+    <div class="note"><b>Project access.</b> Technical Director, General Manager and Superadministrator have company-wide project visibility. Other users see assigned or explicitly granted projects, with limited related views needed for their workflow.</div>
+    <table class="menu-table"><thead><tr><th>Sidebar group</th><th>What it covers</th></tr></thead><tbody><tr><td>Workspace</td><td>Overview and Projects</td></tr><tr><td>Operations</td><td>Requests, field records, Civil work, equipment and Mechanical work</td></tr><tr><td>Insight</td><td>HSE and quality, reports, indirect costs</td></tr><tr><td>Administration</td><td>Configuration, audit history and user accounts</td></tr></tbody></table>
+  </section>
+
+  <section class="group">
+    <div class="brand"><strong>YAFRA</strong><small>SIDEBAR GUIDE</small></div>
+    <div class="eyebrow">Operations</div>
+    <h2>Record the work <span class="group-count">7 menus</span></h2>
+    <p class="group-intro">These screens hold the source transactions used by project progress, cost and performance reports.</p>
+    <article class="menu-card"><h3><span>03</span> Requests</h3><p>Submit and follow Civil, Mechanical and Supply requests.</p><div class="details"><b>Contains</b><span>Request categories, item lines and estimates, project or equipment links, status, review comments, Supply prices, purchase approval steps and processing history.</span></div><div class="details"><b>Use it for</b><span>Submitting needs, reviewing or returning them, pricing items, approving an assigned purchase step, and tracking fulfillment.</span></div></article>
+    <article class="menu-card"><h3><span>04</span> Pile &amp; tie-back</h3><p>Detailed field sheets linked to project execution.</p><div class="details"><b>Contains</b><span>Pile and tie-back record forms, measured or observed field details, record numbers, project and date links, and management checks.</span></div><div class="details"><b>Use it for</b><span>Capturing technical field evidence separately from the daily BOQ quantity log.</span></div></article>
+    <article class="menu-card"><h3><span>05</span> Civil daily log</h3><p>The Site Engineer's daily execution source.</p><div class="details"><b>Contains</b><span>BOQ quantities, manpower and hours, equipment, material movements, fuel, site expenses, constraints, safety and quality events, check status and correction history.</span></div><div class="details"><b>Use it for</b><span>Recording active-project work, then having the Project Manager or Coordinator check the saved report.</span></div></article>
+    <article class="menu-card"><h3><span>06</span> Equipment</h3><p>The asset register for Mechanical operations.</p><div class="details"><b>Contains</b><span>Equipment type, ownership, project assignment, initial meter and rental terms where applicable.</span></div><div class="details"><b>Use it for</b><span>Registering verified assets before they appear in Mechanical daily reports and cost calculations.</span></div></article>
+    <article class="menu-card"><h3><span>07</span> Maintenance</h3><p>Work orders for faults, repairs and return to service.</p><div class="details"><b>Contains</b><span>Fault code, event times, equipment link, spare-part request link, labour, cause, approval, down hours and closeout history.</span></div><div class="details"><b>Use it for</b><span>Tracking repair work and recording labour cost once on the work order.</span></div></article>
+    <article class="menu-card"><h3><span>08</span> Mechanical log</h3><p>Meter-balanced equipment reporting by day.</p><div class="details"><b>Contains</b><span>Operating, idle, down and standby hours, sequential meter readings, operator, fuel by BOQ activity, production, direct operating costs, check status and corrections.</span></div><div class="details"><b>Use it for</b><span>Recording equipment use and the charge or income derived from saved rates and approved rental terms.</span></div></article>
+    <article class="menu-card"><h3><span>09</span> Production standards</h3><p>Effective-dated output benchmarks for equipment types.</p><div class="details"><b>Contains</b><span>Metric, unit, standard output per operating hour, effective date and prior versions.</span></div><div class="details"><b>Use it for</b><span>Comparing actual production with the standard that applied on the report date. Mechanical Manager, TD, GM and Superadministrator can add standards.</span></div></article>
+  </section>
+
+  <section class="group">
+    <div class="brand"><strong>YAFRA</strong><small>SIDEBAR GUIDE</small></div>
+    <div class="eyebrow">Insight</div>
+    <h2>Review and explain results <span class="group-count">3 menus</span></h2>
+    <p class="group-intro">Insight screens read source records. They support investigation, reporting and cost review.</p>
+    <article class="menu-card"><h3><span>10</span> HSE &amp; quality</h3><p>A register built from Civil daily site events.</p><div class="details"><b>Contains</b><span>Safety observations, incidents, near misses, quality inspections and nonconformities, including parent-log check status and linked evidence.</span></div><div class="details"><b>Use it for</b><span>Filtering and exporting safety and quality activity without duplicating the original daily record.</span></div></article>
+    <article class="menu-card"><h3><span>11</span> Reports</h3><p>Preview and export operational and financial views.</p><div class="details"><b>Contains</b><span>Daily, weekly, monthly, annual and custom-period views; project, wing, work type, equipment and check-status filters; Civil, Mechanical, fuel, cost, performance and project-closing detail.</span></div><div class="details"><b>Use it for</b><span>Comparing source-ledger totals, exporting filtered Excel data, or opening the browser print/PDF view.</span></div></article>
+    <article class="menu-card"><h3><span>12</span> Indirect costs</h3><p>Company or project-attributed overhead records.</p><div class="details"><b>Contains</b><span>Configured cost heads, dated actual cost entries, references, amounts and optional project attribution.</span></div><div class="details"><b>Use it for</b><span>Reviewing actual overhead and entering cost records when authorized. Unallocated company costs are not silently assigned to projects.</span></div></article>
+    <div class="note"><b>Report caution.</b> Reports derive from the latest saved source data. Missing prices, unallocated costs or unchecked logs can affect totals; a closing report does not certify a project for closeout.</div>
+  </section>
+
+  <section class="group">
+    <div class="brand"><strong>YAFRA</strong><small>SIDEBAR GUIDE</small></div>
+    <div class="eyebrow">Administration</div>
+    <h2>Control the system <span class="group-count">3 menus</span></h2>
+    <p class="group-intro">These screens are for Technical Director, General Manager and Superadministrator accounts. The underlying role, not a display label, determines authority.</p>
+    <article class="menu-card"><h3><span>13</span> Configuration</h3><p>Company-wide rules and maintained reference data, now grouped into four sections.</p><div class="details"><b>Authority &amp; cost</b><span>Project creator, contract-change approver, equipment income roles, idle rate, rental handling, overhead, fuel and schedule thresholds, alerts and maintenance fault codes.</span></div><div class="details"><b>Purchase approvals</b><span>Wing and request category, amount or significance bands, ordered role or named-user steps, and substitute roles.</span></div><div class="details"><b>Revenue targets</b><span>Weekly, monthly and annual ETB target schedules.</span></div><div class="details"><b>Catalogs &amp; rates</b><span>Work types, trades, materials, equipment, request categories, responsibility and supply items, plus effective-dated source rates and change history.</span></div></article>
+    <article class="menu-card"><h3><span>14</span> Audit log</h3><p>Read-only history of actions and configuration changes.</p><div class="details"><b>Contains</b><span>The latest 250 audit entries, searchable by person, role, action or record, with detail and Excel export.</span></div><div class="details"><b>Use it for</b><span>Tracing who created or changed records and when.</span></div></article>
+    <article class="menu-card"><h3><span>15</span> User accounts</h3><p>Account administration and project access.</p><div class="details"><b>Contains</b><span>Create account, role selection, active/inactive status, password setup status, one-time password reset, custom roles and explicit project grants.</span></div><div class="details"><b>Use it for</b><span>Adding users, resetting credentials, deactivating eligible accounts and granting project visibility.</span></div></article>
+    <div class="note"><b>Superadministrator role.</b> TD or GM can create the first Superadministrator. Once one exists, only a signed-in Superadministrator can create another. A restricted choice is shown as disabled in the account Role list with an explanation.</div>
+    <div class="section-rule"></div>
+    <p class="small">Navigation labels and actions reflect the local Phase 1A system. The left sidebar scrolls on smaller screens. Configuration tables have their own scroll area and retain the column headings while you review long lists.</p>
+  </section>
+</body>
+</html>

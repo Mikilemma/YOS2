@@ -1,0 +1,402 @@
+[
+  {
+    "file": "Complete_System_Workflow",
+    "title": "Complete system workflow",
+    "subtitle": "One record chain from design to project closing",
+    "stages": [
+      [
+        "Engineering design",
+        "Design Engineer / Estimator enters walls, piles and anchors"
+      ],
+      [
+        "Quantity calculation",
+        "Active calculation release produces quantities"
+      ],
+      [
+        "Quotation preparation",
+        "BOQ activities, supply matrix and pricing"
+      ],
+      [
+        "Quotation approval",
+        "Technical, Commercial and Management review"
+      ],
+      [
+        "Client acceptance",
+        "Selected option and client decision recorded"
+      ],
+      [
+        "Contract reconciliation",
+        "Signed quantities, rates, VAT and adjustments"
+      ],
+      [
+        "Project registration",
+        "BOQ, team, matrices and contract dates"
+      ],
+      [
+        "Civil and Mechanical work",
+        "Daily logs for production, hours, fuel and cost"
+      ],
+      [
+        "Requests and procurement",
+        "Project review, Supply pricing, approval bands"
+      ],
+      [
+        "Management checks",
+        "Coordinator or manager checks daily records"
+      ],
+      [
+        "Reporting and analysis",
+        "Period, cost, equipment and constraint reports"
+      ],
+      [
+        "Project closing",
+        "Linked records consolidated and gaps flagged"
+      ]
+    ]
+  },
+  {
+    "file": "Engineering_Quotation_Workflow",
+    "title": "Engineering and quotation workflow",
+    "subtitle": "From a draft option to a converted project",
+    "stages": [
+      [
+        "Approved release",
+        "Management approves effective calculation rules"
+      ],
+      [
+        "New quotation",
+        "Project and client create the draft"
+      ],
+      [
+        "Design inputs",
+        "One row per wall or layer; anchor layers for shoring"
+      ],
+      [
+        "Calculate",
+        "Formulas produce quantities with units"
+      ],
+      [
+        "BOQ and pricing",
+        "Include lines, quantities, rates or resource cost"
+      ],
+      [
+        "Supply matrix",
+        "YAFRA, client or main contractor responsibility"
+      ],
+      [
+        "Submit for review",
+        "Technical stage starts"
+      ],
+      [
+        "Commercial review",
+        "Estimator / QS stage"
+      ],
+      [
+        "Management review",
+        "General Manager stage"
+      ],
+      [
+        "Issued",
+        "Administrator marks the offer issued"
+      ],
+      [
+        "Client decision",
+        "Accepted or rejected with a reference"
+      ],
+      [
+        "Convert to project",
+        "One conversion with signed reconciliation"
+      ]
+    ]
+  },
+  {
+    "file": "Project_Management_Workflow",
+    "title": "Project management workflow",
+    "subtitle": "Contract control and change history",
+    "stages": [
+      [
+        "Project registered",
+        "Identity, team, contract and BOQ"
+      ],
+      [
+        "Matrices assigned",
+        "Responsibility, supply and material ownership"
+      ],
+      [
+        "Daily execution",
+        "Civil and Mechanical records linked to BOQ"
+      ],
+      [
+        "Progress and time status",
+        "Executed quantity and elapsed time compared"
+      ],
+      [
+        "Approved addendum",
+        "Contract value change with a reference"
+      ],
+      [
+        "Extension of time",
+        "Approved days and revised completion"
+      ],
+      [
+        "Matrix amendment",
+        "Linked to an approved addendum"
+      ],
+      [
+        "BOQ amendment",
+        "Effective-dated line and rate changes"
+      ],
+      [
+        "Correction flow",
+        "Reasoned project detail changes"
+      ],
+      [
+        "Project closing",
+        "Contract, cost, stock and constraints reviewed"
+      ]
+    ]
+  },
+  {
+    "file": "Civil_Operations_Workflow",
+    "title": "Civil operations workflow",
+    "subtitle": "Daily source records feed every report",
+    "stages": [
+      [
+        "Select project and date",
+        "Active assigned project"
+      ],
+      [
+        "Header",
+        "Weather, shift, site status and working hours"
+      ],
+      [
+        "Production line",
+        "BOQ activity, planned and executed quantity"
+      ],
+      [
+        "Manpower lines",
+        "Trade, persons, hours and saved rate"
+      ],
+      [
+        "Material movements",
+        "Receipt, issue, wastage, shortage and balance"
+      ],
+      [
+        "Expense lines",
+        "Subcontract, transport, hire and other costs"
+      ],
+      [
+        "Constraints and HSE",
+        "Lost time, action owner, safety and quality"
+      ],
+      [
+        "Record entry",
+        "Server validates project, quantity and stock"
+      ],
+      [
+        "Management check",
+        "Coordinator or manager checks the log"
+      ],
+      [
+        "Reports",
+        "Daily, weekly, financial, constraints and closing"
+      ]
+    ]
+  },
+  {
+    "file": "Mechanical_Operations_Workflow",
+    "title": "Mechanical operations workflow",
+    "subtitle": "Equipment, hours, fuel and maintenance",
+    "stages": [
+      [
+        "Register asset",
+        "Type, ownership, meter and rental terms"
+      ],
+      [
+        "Equipment request",
+        "Civil request reviewed and allocated"
+      ],
+      [
+        "Mobilization",
+        "Asset confirmed at the work location"
+      ],
+      [
+        "Daily report",
+        "Meter start and end with four hour buckets"
+      ],
+      [
+        "Meter balance",
+        "Operating + idle + downtime + standby"
+      ],
+      [
+        "Production",
+        "Quantity against the effective standard"
+      ],
+      [
+        "Fuel split",
+        "Litres per BOQ activity equals the total"
+      ],
+      [
+        "Operating costs",
+        "Parts, repairs, labour and consumables"
+      ],
+      [
+        "Maintenance",
+        "Work order, parts link and close-out"
+      ],
+      [
+        "Reports",
+        "Equipment performance, cost, fuel and closing"
+      ]
+    ]
+  },
+  {
+    "file": "Procurement_Workflow",
+    "title": "Procurement workflow",
+    "subtitle": "Request, pricing and purchase authorization",
+    "stages": [
+      [
+        "Site need",
+        "Requester creates item lines and estimate"
+      ],
+      [
+        "Project review",
+        "Coordinator or manager approves, returns or rejects"
+      ],
+      [
+        "Mechanical review",
+        "Allocation and mobilization for equipment"
+      ],
+      [
+        "Supply pricing",
+        "Every line priced with source and reference"
+      ],
+      [
+        "Band selection",
+        "Wing, category and amount or significance"
+      ],
+      [
+        "Approval steps",
+        "Ordered role or named approver"
+      ],
+      [
+        "Processing",
+        "Supply or wing fulfils the request"
+      ],
+      [
+        "Completed",
+        "Result recorded in the linked ledger"
+      ],
+      [
+        "Returned",
+        "Requester corrects and resubmits"
+      ],
+      [
+        "Rejected",
+        "Closed with a reason"
+      ]
+    ]
+  },
+  {
+    "file": "Financial_Workflow",
+    "title": "Financial workflow",
+    "subtitle": "Source records to gross profit",
+    "stages": [
+      [
+        "BOQ execution",
+        "Quantity x rate effective on the log date"
+      ],
+      [
+        "Turnover",
+        "Earned Civil value"
+      ],
+      [
+        "Manpower",
+        "Hours x saved rate, Project allocation only"
+      ],
+      [
+        "Equipment",
+        "Operating and idle charge from saved snapshots"
+      ],
+      [
+        "Materials and fuel",
+        "YAFRA FIFO issue cost"
+      ],
+      [
+        "Site expenses",
+        "Subcontract and other Civil costs"
+      ],
+      [
+        "Direct cost",
+        "Sum of linked cost components"
+      ],
+      [
+        "Overhead",
+        "Percentage of direct cost or actual indirect cost"
+      ],
+      [
+        "Total expense",
+        "Direct cost plus overhead"
+      ],
+      [
+        "Gross profit",
+        "Turnover minus total expense"
+      ],
+      [
+        "Incomplete flags",
+        "Missing rates and unpriced lines shown, not hidden"
+      ]
+    ]
+  },
+  {
+    "file": "Administration_Workflow",
+    "title": "Administration workflow",
+    "subtitle": "Configure, control and recover YOS",
+    "stages": [
+      [
+        "Install and start",
+        "Node 22.13+, loopback port 3000"
+      ],
+      [
+        "Create accounts",
+        "Role, temporary password and first change"
+      ],
+      [
+        "Assign access",
+        "Project Manager, Site Engineer or explicit grant"
+      ],
+      [
+        "Set authority",
+        "Project creation, contract change, income status"
+      ],
+      [
+        "Set cost rules",
+        "Idle rate, handling, overhead and tolerances"
+      ],
+      [
+        "Configure approvals",
+        "Bands and ordered approver steps"
+      ],
+      [
+        "Maintain catalogs",
+        "Items and effective-dated rates"
+      ],
+      [
+        "Approve calculation rules",
+        "Propose, review and release"
+      ],
+      [
+        "Set targets",
+        "Weekly, monthly or annual revenue"
+      ],
+      [
+        "Audit and backup",
+        "Investigate history and protect the data"
+      ],
+      [
+        "Test and recover",
+        "Isolated tests, validated restore and reset"
+      ]
+    ]
+  }
+]

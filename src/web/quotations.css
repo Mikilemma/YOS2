@@ -1,0 +1,37 @@
+.q-zone{display:grid;gap:16px;min-width:0;grid-template-columns:minmax(0,1fr);color:#1c2831;font-size:13px}
+.q-zone .card{min-width:0}
+.q-zone .card-title{margin-bottom:12px}
+.q-buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.q-buttons .btn{white-space:normal;height:auto;min-height:34px}
+.q-fields{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));margin:12px 0}
+.q-label{display:grid;align-content:start;gap:6px;font-size:12px;font-weight:600;color:#41565a}
+.q-zone :is(select,input:not([type=checkbox]),textarea){width:100%;min-width:100px;padding:9px;border:1px solid #cfdad8;border-radius:6px;background:white;color:#20393d;font:inherit}
+.q-zone textarea{min-height:76px}
+.q-zone td textarea{width:320px;min-height:94px}
+.q-zone td input:not([type=checkbox]){min-width:135px}
+.q-zone td select{min-width:132px}
+.q-zone .table-wrap{overflow:auto;max-width:100%;max-height:62vh}
+.q-zone th{position:sticky;top:0;background:#f2f6f5;z-index:1}
+.q-zone .q-detail{border:1px solid #dae3e2;border-radius:9px;margin:10px 0;padding:12px;line-height:1.55}
+.q-zone summary{cursor:pointer;font-weight:700;color:#244946}
+.q-zone summary:hover{color:#507809}
+.q-zone .modal-note,.q-wrap{white-space:normal;overflow-wrap:anywhere;line-height:1.55}
+.q-wrap{min-width:280px}
+.q-zone [hidden]{display:none!important}
+.q-zone .q-error .modal-note{border-left:4px solid #b54c3f;color:#842f22;background:#fff3ef}
+.q-qty{border-bottom:5px solid transparent;background:linear-gradient(90deg,var(--c) var(--w),#eaf0ee var(--w)) bottom left / 100% 4px no-repeat;min-width:72px;padding:5px 0}
+.q-print{font:13px Arial,sans-serif;color:#1c2831}
+.q-print h2{padding:14px;background:#1c2831;color:white;border-bottom:4px solid #a2c617}
+.q-print table{border-collapse:collapse;width:100%}
+.q-print td,.q-print th{padding:7px;border:1px solid #d0dcda;text-align:left;white-space:normal;overflow-wrap:anywhere}
+.q-print td:nth-child(2){min-width:160px}
+.q-print th{background:#e6efc7}
+@media print{.q-print{font-size:10pt;print-color-adjust:exact}.q-print tr{break-inside:avoid}.q-print .table-wrap{overflow:visible;max-height:none}}
+.q-spec {margin:14px 0;padding:12px 0;border-bottom:1px solid #e4eae8;min-width:0}
+.q-spec p {font-size:13px;line-height:1.55;margin:5px 0;overflow-wrap:anywhere}
+.q-spec small {color:#38645e}
+.q-spec select,.q-spec .q-label {min-width:0;max-width:100%;grid-template-columns:minmax(0,1fr)}
+.q-zone .q-spec select {text-overflow:ellipsis;min-width:0}
+.quotation-boq-row .field select,.boq-amendment-row select[name=specificationChoice] {text-overflow:ellipsis;max-width:100%}
+.boq-amendment-row select[name=specificationChoice] {width:240px}
+

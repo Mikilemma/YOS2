@@ -1,0 +1,1010 @@
+{
+  "sourceWorkbook": "01_YAFRA_REPORT_2026_19__REV00.xlsx",
+  "currency": "ETB",
+  "equipmentTypes": [
+    {
+      "id": "hd-crp",
+      "name": "Heavy-Duty Crawler Rotary Piling Rig",
+      "unit": "Per Hr.",
+      "rate": 11681.09589041096,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 2"
+    },
+    {
+      "id": "ld-wdr",
+      "name": "Light-Duty Wheeled Drilling Rig",
+      "unit": "Per Hr.",
+      "rate": 9543.37899543379,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 3"
+    },
+    {
+      "id": "mhc",
+      "name": "Mobile Hydraulic Crane",
+      "unit": "Per Hr.",
+      "rate": 4000,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 4"
+    },
+    {
+      "id": "adr",
+      "name": "Anchor Drilling Rig",
+      "unit": "Per Hr.",
+      "rate": 4962.557077625571,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 5"
+    },
+    {
+      "id": "cgp",
+      "name": "Cement Grouting Plant",
+      "unit": "Per Hr.",
+      "rate": 2004.109589041096,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 6"
+    },
+    {
+      "id": "dmsm",
+      "name": "Dry-Mix Shotcrete Machine",
+      "unit": "Per Hr.",
+      "rate": 2290.4109589041095,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 7"
+    },
+    {
+      "id": "ases",
+      "name": "Anchor Stressing Equipment Set",
+      "unit": "Per Hr.",
+      "rate": 1145.2054794520548,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 8"
+    },
+    {
+      "id": "iac",
+      "name": "Industrial Air Compressor",
+      "unit": "Per Hr.",
+      "rate": 2004.109589041096,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 9"
+    },
+    {
+      "id": "dpg",
+      "name": "Diesel-Powered Generator",
+      "unit": "Per Hr.",
+      "rate": 1030.6849315068494,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 10"
+    },
+    {
+      "id": "ppg",
+      "name": "Petrol-Powered Generator",
+      "unit": "Per Hr.",
+      "rate": 1030.6849315068494,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 11"
+    },
+    {
+      "id": "whe",
+      "name": "Wheeled Hydraulic Excavator",
+      "unit": "Per Hr.",
+      "rate": 6000,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 12"
+    },
+    {
+      "id": "bhl",
+      "name": "Backhoe Loader",
+      "unit": "Per Hr.",
+      "rate": 2500,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 13"
+    },
+    {
+      "id": "che",
+      "name": "Crawler Hydraulic Excavator",
+      "unit": "Per Hr.",
+      "rate": 4500,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 14"
+    },
+    {
+      "id": "cdp",
+      "name": "Construction Dewatering Pump",
+      "unit": "Per Hr.",
+      "rate": 312.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 15"
+    },
+    {
+      "id": "ag",
+      "name": "Angle Grinder",
+      "unit": "Per Hr.",
+      "rate": 35,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 16"
+    },
+    {
+      "id": "slcm",
+      "name": "Self-Loading Concrete Mixer",
+      "unit": "Per Hr.",
+      "rate": 2500,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 17"
+    },
+    {
+      "id": "hd-lbt",
+      "name": "Heavy-Duty Low-Bed Transport Trailer",
+      "unit": "Per Trip AA",
+      "rate": 350000,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 18"
+    },
+    {
+      "id": "ld-lbt",
+      "name": "Light-Duty Low-Bed Transport Trailer",
+      "unit": "Per Trip AA",
+      "rate": 300000,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 19"
+    },
+    {
+      "id": "hd-fct",
+      "name": "High Duty Flatbed Cargo Truck",
+      "unit": "Per Trip AA",
+      "rate": 50000,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 20"
+    },
+    {
+      "id": "tmhlc",
+      "name": "Truck-Mounted Hydraulic Loader Crane",
+      "unit": "Per Trip AA",
+      "rate": 45000,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 21"
+    },
+    {
+      "id": "md-fct",
+      "name": "Medium Duty Flatbed Cargo Truck",
+      "unit": "Per Trip AA",
+      "rate": 40000,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 22"
+    },
+    {
+      "id": "sd-fct",
+      "name": "Small Duty Flatbed Cargo Truck",
+      "unit": "Per Trip AA",
+      "rate": 35000,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 23"
+    },
+    {
+      "id": "ld-fl",
+      "name": "Forklift Light Duty",
+      "unit": "Per Hr.",
+      "rate": 4375,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 24"
+    },
+    {
+      "id": "hd-fl",
+      "name": "Forklift Heavy Duty",
+      "unit": "Per Hr.",
+      "rate": 5625,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 25"
+    },
+    {
+      "id": "",
+      "name": "Welding Machine",
+      "unit": "Per Hr.",
+      "rate": 208.2191780821918,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 26"
+    },
+    {
+      "id": "",
+      "name": "Casing Shoe (600mm)",
+      "unit": "Per Hr.",
+      "rate": 95.4337899543379,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 62"
+    },
+    {
+      "id": "",
+      "name": "Casing Adopter (600mm)",
+      "unit": "Per Hr.",
+      "rate": 30.538812785388128,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 63"
+    },
+    {
+      "id": "",
+      "name": "Casing (600mm)",
+      "unit": "Per Hr.",
+      "rate": 87.79908675799086,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 64"
+    },
+    {
+      "id": "",
+      "name": "Casing Shoe (800mm)",
+      "unit": "Per Hr.",
+      "rate": 106.88584474885845,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 65"
+    },
+    {
+      "id": "",
+      "name": "Casing Adopter (800mm)",
+      "unit": "Per Hr.",
+      "rate": 38.17351598173516,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 66"
+    },
+    {
+      "id": "",
+      "name": "Casing (800mm)",
+      "unit": "Per Hr.",
+      "rate": 99.25114155251141,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 67"
+    },
+    {
+      "id": "",
+      "name": "Casing Shoe (1000mm)",
+      "unit": "Per Hr.",
+      "rate": 118.337899543379,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 68"
+    },
+    {
+      "id": "",
+      "name": "Casing Adopter (1000mm)",
+      "unit": "Per Hr.",
+      "rate": 41.990867579908674,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 69"
+    },
+    {
+      "id": "",
+      "name": "Casing (1000mm)",
+      "unit": "Per Hr.",
+      "rate": 110.70319634703196,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 70"
+    },
+    {
+      "id": "",
+      "name": "Casing Shoe (1200mm)",
+      "unit": "Per Hr.",
+      "rate": 141.2420091324201,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 71"
+    },
+    {
+      "id": "",
+      "name": "Casing Adopter (1200mm)",
+      "unit": "Per Hr.",
+      "rate": 45.80821917808219,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 72"
+    },
+    {
+      "id": "",
+      "name": "Casing (1200mm)",
+      "unit": "Per Hr.",
+      "rate": 133.60730593607306,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / EQUIPMENT / row 73"
+    }
+  ],
+  "manpowerTrades": [
+    {
+      "id": "project-manager",
+      "name": "Project Manager",
+      "unit": "hr",
+      "rate": 360.5769230769231,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 2"
+    },
+    {
+      "id": "project-engineer",
+      "name": "Project Engineer",
+      "unit": "hr",
+      "rate": 235.57692307692307,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 3"
+    },
+    {
+      "id": "pilling-foreman",
+      "name": "Pilling Foreman",
+      "unit": "hr",
+      "rate": 312.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 4"
+    },
+    {
+      "id": "anchoring-foreman",
+      "name": "Anchoring Foreman",
+      "unit": "hr",
+      "rate": 269.2307692307692,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 5"
+    },
+    {
+      "id": "grouting-foreman",
+      "name": "Grouting Foreman",
+      "unit": "hr",
+      "rate": 269.2307692307692,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 6"
+    },
+    {
+      "id": "pillin-rig-oeratot-i",
+      "name": "Pillin Rig Oeratot I",
+      "unit": "hr",
+      "rate": 480.7692307692308,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 7"
+    },
+    {
+      "id": "pilling-rig-operator-ii",
+      "name": "Pilling Rig Operator II",
+      "unit": "hr",
+      "rate": 437.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 8"
+    },
+    {
+      "id": "pilling-rig-operator-iii",
+      "name": "Pilling Rig Operator III",
+      "unit": "hr",
+      "rate": 360.5769230769231,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 9"
+    },
+    {
+      "id": "ass-pilling-rig-operator",
+      "name": "Ass. Pilling Rig Operator",
+      "unit": "hr",
+      "rate": 187.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 10"
+    },
+    {
+      "id": "frontman-i",
+      "name": "Frontman I",
+      "unit": "hr",
+      "rate": 144.23076923076923,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 11"
+    },
+    {
+      "id": "frontman-ii",
+      "name": "Frontman II",
+      "unit": "hr",
+      "rate": 129.80769230769232,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 12"
+    },
+    {
+      "id": "helpers",
+      "name": "Helpers",
+      "unit": "hr",
+      "rate": 105.76923076923077,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 13"
+    },
+    {
+      "id": "anchoring-rig-operator-i",
+      "name": "Anchoring Rig Operator I",
+      "unit": "hr",
+      "rate": 269.2307692307692,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 14"
+    },
+    {
+      "id": "anchoring-rig-operator-ii",
+      "name": "Anchoring Rig Operator II",
+      "unit": "hr",
+      "rate": 230.76923076923077,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 15"
+    },
+    {
+      "id": "anchoring-rig-operator-iii",
+      "name": "Anchoring Rig Operator III",
+      "unit": "hr",
+      "rate": 187.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 16"
+    },
+    {
+      "id": "ass-anchoring-rig-operator",
+      "name": "Ass. Anchoring Rig Operator",
+      "unit": "hr",
+      "rate": 132.21153846153845,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 17"
+    },
+    {
+      "id": "shotcrete-nozzle-man",
+      "name": "Shotcrete Nozzle Man",
+      "unit": "hr",
+      "rate": 187.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 18"
+    },
+    {
+      "id": "compressor-operator",
+      "name": "Compressor Operator",
+      "unit": "hr",
+      "rate": 187.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 19"
+    },
+    {
+      "id": "grout-machine-operator",
+      "name": "Grout Machine Operator",
+      "unit": "hr",
+      "rate": 187.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 20"
+    },
+    {
+      "id": "carpenter",
+      "name": "Carpenter",
+      "unit": "hr",
+      "rate": 168.26923076923077,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 21"
+    },
+    {
+      "id": "senior-mechanic",
+      "name": "Senior Mechanic",
+      "unit": "hr",
+      "rate": 447.11538461538464,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 22"
+    },
+    {
+      "id": "mechanic-i",
+      "name": "Mechanic I",
+      "unit": "hr",
+      "rate": 312.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 23"
+    },
+    {
+      "id": "mechanic-ii",
+      "name": "Mechanic II",
+      "unit": "hr",
+      "rate": 230.76923076923077,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 24"
+    },
+    {
+      "id": "mechanic-iii",
+      "name": "Mechanic III",
+      "unit": "hr",
+      "rate": 187.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 25"
+    },
+    {
+      "id": "ass-mechanic",
+      "name": "Ass. Mechanic",
+      "unit": "hr",
+      "rate": 132.21153846153845,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 26"
+    },
+    {
+      "id": "senior-electrician",
+      "name": "Senior Electrician",
+      "unit": "hr",
+      "rate": 432.6923076923077,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 27"
+    },
+    {
+      "id": "electrician-i",
+      "name": "Electrician I",
+      "unit": "hr",
+      "rate": 312.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 28"
+    },
+    {
+      "id": "electrician-ii",
+      "name": "Electrician II",
+      "unit": "hr",
+      "rate": 230.76923076923077,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 29"
+    },
+    {
+      "id": "electrician-iii",
+      "name": "Electrician III",
+      "unit": "hr",
+      "rate": 187.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 30"
+    },
+    {
+      "id": "ass-electrician",
+      "name": "Ass. Electrician",
+      "unit": "hr",
+      "rate": 132.21153846153845,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 31"
+    },
+    {
+      "id": "site-store-keeper",
+      "name": "Site Store Keeper",
+      "unit": "hr",
+      "rate": 81.73076923076923,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 32"
+    },
+    {
+      "id": "time-keeper",
+      "name": "Time Keeper",
+      "unit": "hr",
+      "rate": 81.73076923076923,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 33"
+    },
+    {
+      "id": "welder-i",
+      "name": "Welder I",
+      "unit": "hr",
+      "rate": 312.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 34"
+    },
+    {
+      "id": "welder-ii",
+      "name": "Welder II",
+      "unit": "hr",
+      "rate": 230.76923076923077,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 35"
+    },
+    {
+      "id": "welder-iii",
+      "name": "Welder III",
+      "unit": "hr",
+      "rate": 187.5,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 36"
+    },
+    {
+      "id": "ass-welder",
+      "name": "Ass. Welder",
+      "unit": "hr",
+      "rate": 132.21153846153845,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 37"
+    },
+    {
+      "id": "crane-operator",
+      "name": "Crane Operator",
+      "unit": "hr",
+      "rate": 230.76923076923077,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 38"
+    },
+    {
+      "id": "bar-bender",
+      "name": "Bar Bender",
+      "unit": "hr",
+      "rate": 173.07692307692307,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 39"
+    },
+    {
+      "id": "rebar-fab-foreman",
+      "name": "Rebar Fab. Foreman",
+      "unit": "hr",
+      "rate": 269.2307692307692,
+      "rateBasis": "hourly",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / MANPOWER / row 40"
+    }
+  ],
+  "materials": [
+    {
+      "id": "ready-mix-concrete-c-25",
+      "name": "Ready Mix Concrete (C-25)",
+      "unit": "m³",
+      "rate": 19950,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 2"
+    },
+    {
+      "id": "reinforcement-bar",
+      "name": "Reinforcement Bar",
+      "unit": "Kg",
+      "rate": 218.4,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 3"
+    },
+    {
+      "id": "tying-wire-rebar",
+      "name": "Tying Wire (Rebar)",
+      "unit": "Kg",
+      "rate": 304.5,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 4"
+    },
+    {
+      "id": "tying-wire-formwork",
+      "name": "Tying Wire (Formwork)",
+      "unit": "Kg",
+      "rate": 304.5,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 5"
+    },
+    {
+      "id": "diesel",
+      "name": "Diesel",
+      "unit": "Lit",
+      "rate": 193.20000000000002,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 6"
+    },
+    {
+      "id": "benzene",
+      "name": "Benzene",
+      "unit": "Lit",
+      "rate": 173.25,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 7"
+    },
+    {
+      "id": "cement-opc",
+      "name": "Cement (OPC)",
+      "unit": "Qtl",
+      "rate": 2205,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 8"
+    },
+    {
+      "id": "cement-ppc",
+      "name": "Cement (PPC)",
+      "unit": "Qtl",
+      "rate": 1995,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 9"
+    },
+    {
+      "id": "aggregate-00",
+      "name": "Aggregate (00)",
+      "unit": "m³",
+      "rate": 6289.5,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 10"
+    },
+    {
+      "id": "aggregate-01",
+      "name": "Aggregate (01)",
+      "unit": "m³",
+      "rate": 5250,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 11"
+    },
+    {
+      "id": "aggregate-02",
+      "name": "Aggregate (02)",
+      "unit": "m³",
+      "rate": 5145,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 12"
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "unit": "m³",
+      "rate": 6877.5,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 13"
+    },
+    {
+      "id": "7-wire-anchor-strand-15-24mm",
+      "name": "7- Wire Anchor Strand (15.24mm)",
+      "unit": "ml",
+      "rate": 686.0700000000002,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 14"
+    },
+    {
+      "id": "7-wire-anchor-strand-12-70mm",
+      "name": "7- Wire Anchor Strand (12.70mm)",
+      "unit": "ml",
+      "rate": 474.01200000000006,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 15"
+    },
+    {
+      "id": "hdpe-strand-cover-20mm",
+      "name": "HDPE Strand Cover (20mm)",
+      "unit": "ml",
+      "rate": 94.5,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 16"
+    },
+    {
+      "id": "hdpe-strand-cover-25mm",
+      "name": "HDPE Strand Cover (25mm)",
+      "unit": "ml",
+      "rate": 94.5,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 17"
+    },
+    {
+      "id": "grout-injecting-hose",
+      "name": "Grout Injecting Hose",
+      "unit": "ml",
+      "rate": 113.4,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 18"
+    },
+    {
+      "id": "anchor-centralizer",
+      "name": "Anchor Centralizer",
+      "unit": "Pcs",
+      "rate": 141.75,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 19"
+    },
+    {
+      "id": "internal-spacer-2-hole",
+      "name": "Internal Spacer (2 hole)",
+      "unit": "Pcs",
+      "rate": 304.5,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 20"
+    },
+    {
+      "id": "internal-spacer-3-hole",
+      "name": "Internal Spacer (3 hole)",
+      "unit": "Pcs",
+      "rate": 315,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 21"
+    },
+    {
+      "id": "internal-spacer-4-hole",
+      "name": "Internal Spacer (4 hole)",
+      "unit": "Pcs",
+      "rate": 325.5,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 22"
+    },
+    {
+      "id": "sleeve",
+      "name": "Sleeve",
+      "unit": "Pcs",
+      "rate": 15.75,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 23"
+    },
+    {
+      "id": "injection-hose-tap-screw",
+      "name": "Injection Hose Tap Screw",
+      "unit": "Pcs",
+      "rate": 36.75,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 24"
+    },
+    {
+      "id": "anchor-head-2-hole",
+      "name": "Anchor Head (2 Hole)",
+      "unit": "Pcs",
+      "rate": 2100,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 25"
+    },
+    {
+      "id": "anchor-head-3-hole",
+      "name": "Anchor Head (3 Hole)",
+      "unit": "Pcs",
+      "rate": 3150,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 26"
+    },
+    {
+      "id": "anchor-head-4-hole",
+      "name": "Anchor Head (4 Hole)",
+      "unit": "Pcs",
+      "rate": 4200,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 27"
+    },
+    {
+      "id": "anchor-wedge-15-24mm",
+      "name": "Anchor Wedge  (15.24mm)",
+      "unit": "Pcs",
+      "rate": 1050,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 28"
+    },
+    {
+      "id": "anchor-wedge-12-70mm",
+      "name": "Anchor Wedge  (12.70mm)",
+      "unit": "Pcs",
+      "rate": 1050,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 29"
+    },
+    {
+      "id": "strand-protection-cup",
+      "name": "Strand Protection Cup",
+      "unit": "Pcs",
+      "rate": 52.5,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 30"
+    },
+    {
+      "id": "distribution-plate-20x20x-0-25",
+      "name": "Distribution Plate (20x20x.0.25)",
+      "unit": "Pcs",
+      "rate": 5250,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 31"
+    },
+    {
+      "id": "distribution-plate-20x20x-0-20",
+      "name": "Distribution Plate (20x20x.0.20)",
+      "unit": "Pcs",
+      "rate": 4200,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 32"
+    },
+    {
+      "id": "distribution-plate-20x20x-0-15",
+      "name": "Distribution Plate (20x20x.0.15)",
+      "unit": "Pcs",
+      "rate": 3150,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 33"
+    },
+    {
+      "id": "core-bit",
+      "name": "Core bit",
+      "unit": "Pcs",
+      "rate": 11025,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 34"
+    },
+    {
+      "id": "tungsten-carbide-bit",
+      "name": "Tungsten Carbide Bit",
+      "unit": "Pcs",
+      "rate": 1575,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 35"
+    },
+    {
+      "id": "shotcrete-nozzle",
+      "name": "Shotcrete Nozzle",
+      "unit": "Pcs",
+      "rate": 10500,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 36"
+    },
+    {
+      "id": "heavy-duty-shotcrete-rubber",
+      "name": "Heavy Duty Shotcrete Rubber",
+      "unit": "Pcs",
+      "rate": 47250,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 37"
+    },
+    {
+      "id": "grout-pump-balls",
+      "name": "Grout Pump Balls",
+      "unit": "Pcs",
+      "rate": 10500,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 38"
+    },
+    {
+      "id": "grout-pump-ball-seaters",
+      "name": "Grout Pump Ball Seaters",
+      "unit": "Pcs",
+      "rate": 12600,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 39"
+    },
+    {
+      "id": "grout-aid",
+      "name": "Grout AID",
+      "unit": "Kg",
+      "rate": 5670,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 40"
+    },
+    {
+      "id": "oils",
+      "name": "Oils",
+      "unit": "Lit",
+      "rate": 0,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 41"
+    },
+    {
+      "id": "grease",
+      "name": "Grease",
+      "unit": "Lit",
+      "rate": 0,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 42"
+    },
+    {
+      "id": "welding-electrode",
+      "name": "Welding Electrode",
+      "unit": "Pcs",
+      "rate": 370.65000000000003,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 43"
+    },
+    {
+      "id": "grinder-disk",
+      "name": "Grinder Disk",
+      "unit": "Pcs",
+      "rate": 147,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 44"
+    },
+    {
+      "id": "ready-mix-concrete-c-25",
+      "name": "Ready Mix Concrete (C-25)",
+      "unit": "m³",
+      "rate": 22942.5,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 45"
+    },
+    {
+      "id": "ready-mix-concrete-c-35",
+      "name": "Ready Mix Concrete (C-35)",
+      "unit": "m³",
+      "rate": 26383.874999999996,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 46"
+    },
+    {
+      "id": "ready-mix-concrete-c-37",
+      "name": "Ready Mix Concrete (C-37)",
+      "unit": "m³",
+      "rate": 30341.456249999992,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 47"
+    },
+    {
+      "id": "ready-mix-concrete-c-40",
+      "name": "Ready Mix Concrete (C-40)",
+      "unit": "m³",
+      "rate": 34892.67468749999,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 48"
+    },
+    {
+      "id": "ready-mix-concrete-c-45",
+      "name": "Ready Mix Concrete (C-45)",
+      "unit": "m³",
+      "rate": 40126.57589062498,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 49"
+    },
+    {
+      "id": "50mm-dia-pvc-pipe",
+      "name": "50mm dia PVC Pipe",
+      "unit": "Pcs",
+      "rate": 776.0869565217392,
+      "rateBasis": "unit",
+      "source": "01_YAFRA_REPORT_2026_19__REV00.xlsx / CONSUMABLE MATERIAL / row 50"
+    }
+  ]
+}

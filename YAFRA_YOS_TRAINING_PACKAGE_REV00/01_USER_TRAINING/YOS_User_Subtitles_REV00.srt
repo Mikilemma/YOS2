@@ -1,0 +1,1331 @@
+1
+00:00:00,000 --> 00:00:08,500
+Welcome to the YAFRA Operating System user training.
+
+2
+00:00:08,850 --> 00:00:17,350
+This course teaches you how to do your daily work in YOS.
+
+3
+00:00:17,700 --> 00:00:26,200
+It follows the left-side menu, from the first sign-in to the project closing review.
+
+4
+00:00:26,550 --> 00:00:35,050
+YOS connects four things that used to live in separate files: the engineering estimate, the signed contract, the daily site record and the management report.
+
+5
+00:00:35,400 --> 00:00:43,900
+When you enter a record, you create the source for every report that follows.
+
+6
+00:00:44,250 --> 00:00:51,646
+That is why accuracy matters more than speed.
+
+7
+00:00:51,996 --> 00:01:00,305
+This course uses fictional training records.
+
+8
+00:01:00,655 --> 00:01:09,155
+Never practise on the live company database.
+
+9
+00:01:10,000 --> 00:01:18,500
+YOS is a local application for project, Civil, Mechanical, Supply, equipment, cost and reporting records.
+
+10
+00:01:18,850 --> 00:01:27,350
+It runs on one computer inside YAFRA.
+
+11
+00:01:27,700 --> 00:01:36,200
+It is not an internet service.
+
+12
+00:01:36,550 --> 00:01:45,050
+The system covers the full operational chain.
+
+13
+00:01:45,400 --> 00:01:51,485
+Engineering design produces quantities.
+
+14
+00:01:51,835 --> 00:01:57,921
+Quantities become a quotation.
+
+15
+00:01:58,271 --> 00:02:06,771
+The quotation is reviewed, approved and issued.
+
+16
+00:02:07,121 --> 00:02:14,727
+The client accepts an option.
+
+17
+00:02:15,077 --> 00:02:23,577
+The signed contract is reconciled and registered as a project.
+
+18
+00:02:23,927 --> 00:02:32,427
+Civil and Mechanical teams record daily work.
+
+19
+00:02:32,777 --> 00:02:41,277
+Requests carry site needs through Supply pricing and purchase approval.
+
+20
+00:02:41,627 --> 00:02:50,127
+Reports turn the same records into management information.
+
+21
+00:02:50,477 --> 00:02:58,977
+The closing export consolidates the project.
+
+22
+00:02:59,327 --> 00:03:01,527
+Look at the workflow diagram.
+
+23
+00:03:01,877 --> 00:03:05,455
+Each arrow is a record link, not a copy.
+
+24
+00:03:05,805 --> 00:03:14,154
+The BOQ line you see on a Civil log is the same line that carries the contract rate into the report.
+
+25
+00:03:14,504 --> 00:03:19,950
+The equipment asset on a Mechanical report is the same asset that was allocated to a request.
+
+26
+00:03:20,000 --> 00:03:28,500
+Start YOS from the project folder with the start command.
+
+27
+00:03:28,850 --> 00:03:37,350
+Open the local address in your browser.
+
+28
+00:03:37,700 --> 00:03:46,200
+The sign-in card has a username, a password and an eye button.
+
+29
+00:03:46,550 --> 00:03:55,050
+Use the eye button only when you are alone at the screen.
+
+30
+00:03:55,400 --> 00:04:03,900
+It shows the typed password so you can check a typing error.
+
+31
+00:04:04,250 --> 00:04:12,750
+At your first sign-in, YOS asks you to replace the temporary password.
+
+32
+00:04:13,100 --> 00:04:21,600
+Use at least twelve characters.
+
+33
+00:04:21,950 --> 00:04:30,450
+Choose something you do not use on another system.
+
+34
+00:04:30,800 --> 00:04:39,300
+Save the password, then the workspace opens.
+
+35
+00:04:39,650 --> 00:04:48,150
+To change your password later, open the account menu at the upper right and select Change password.
+
+36
+00:04:48,500 --> 00:04:57,000
+Sign out from the same menu when you leave the computer, especially on a shared station.
+
+37
+00:04:57,350 --> 00:05:05,850
+If the sign-in fails, check the username with your administrator.
+
+38
+00:05:06,200 --> 00:05:14,700
+Do not keep trying; a locked or inactive account will not open with more attempts.
+
+39
+00:05:15,050 --> 00:05:23,550
+Your role controls what you see and what you can save.
+
+40
+00:05:23,900 --> 00:05:31,717
+A hidden menu is not the only control.
+
+41
+00:05:32,067 --> 00:05:40,567
+The server checks every save against your role and your project assignments.
+
+42
+00:05:40,917 --> 00:05:48,735
+If a save is refused, read the message.
+
+43
+00:05:49,085 --> 00:05:55,925
+It names the rule that stopped it.
+
+44
+00:06:00,000 --> 00:06:08,500
+The screen has a left sidebar, a top bar and a content area.
+
+45
+00:06:08,850 --> 00:06:17,350
+The sidebar groups menus under Workspace, Operations, Insight and Administration.
+
+46
+00:06:17,700 --> 00:06:26,200
+Workspace holds Overview, Engineering and quotation, and Projects.
+
+47
+00:06:26,550 --> 00:06:35,050
+Operations holds Requests, Pile and tie-back, Civil daily log, Equipment, Maintenance, Mechanical log and Production standards.
+
+48
+00:06:35,400 --> 00:06:43,900
+Insight holds HSE and quality, Reports, and Indirect costs.
+
+49
+00:06:44,250 --> 00:06:52,750
+Administration holds Configuration, Audit log and User accounts.
+
+50
+00:06:53,100 --> 00:07:01,600
+The top bar shows the breadcrumb, a search button, the request alert bell and your account menu.
+
+51
+00:07:01,950 --> 00:07:10,450
+The breadcrumb tells you where you are.
+
+52
+00:07:10,800 --> 00:07:19,300
+The bell opens current actions and warnings.
+
+53
+00:07:19,650 --> 00:07:28,150
+Most pages follow the same pattern.
+
+54
+00:07:28,500 --> 00:07:37,000
+A heading explains the page.
+
+55
+00:07:37,350 --> 00:07:45,850
+A filter card narrows the data.
+
+56
+00:07:46,200 --> 00:07:54,700
+A table shows the records.
+
+57
+00:07:55,050 --> 00:08:03,550
+Buttons in the card heading export, print or add a record.
+
+58
+00:08:03,900 --> 00:08:12,400
+In a form, a red asterisk marks a required field.
+
+59
+00:08:12,750 --> 00:08:21,250
+The asterisk appears when a field becomes required, including after you change a selection.
+
+60
+00:08:21,600 --> 00:08:30,100
+Dropdowns show only the values your role and the current record allow.
+
+61
+00:08:30,450 --> 00:08:38,950
+Add-row buttons add a line to a section.
+
+62
+00:08:39,300 --> 00:08:47,800
+Remove deletes an unsaved line.
+
+63
+00:08:48,150 --> 00:08:56,650
+Saved lines are corrected through the correction flow, not removed.
+
+64
+00:08:57,000 --> 00:09:05,500
+A toast message confirms a save or shows a server error.
+
+65
+00:09:05,850 --> 00:09:11,130
+Read the exact sentence.
+
+66
+00:09:11,480 --> 00:09:19,980
+The message is written to tell you which rule failed.
+
+67
+00:09:20,330 --> 00:09:24,359
+Dates use the business date in the company time zone.
+
+68
+00:09:24,709 --> 00:09:26,909
+Money is in ETB.
+
+69
+00:09:27,259 --> 00:09:29,950
+Units come from the catalog item or the BOQ line.
+
+70
+00:09:30,000 --> 00:09:38,500
+The Overview page answers three questions: what is running, what is waiting, and where the portfolio stands.
+
+71
+00:09:38,850 --> 00:09:47,350
+Active projects counts the active projects in your scope.
+
+72
+00:09:47,700 --> 00:09:56,200
+Month BOQ value is the earned value of Civil work this month.
+
+73
+00:09:56,550 --> 00:10:05,050
+It uses executed quantity and the contract rate effective on each log date.
+
+74
+00:10:05,400 --> 00:10:13,900
+Open requests counts requests that are not processing, completed or rejected.
+
+75
+00:10:14,250 --> 00:10:22,750
+Logs awaiting check counts daily records without a management check.
+
+76
+00:10:23,100 --> 00:10:31,600
+The project portfolio table shows each project, its client, its progress and its status.
+
+77
+00:10:31,950 --> 00:10:40,450
+Progress is physical execution from linked BOQ quantities and Civil entries.
+
+78
+00:10:40,800 --> 00:10:49,300
+It is not a payment figure.
+
+79
+00:10:49,650 --> 00:10:58,150
+Needs your attention lists requests and checks that need your role.
+
+80
+00:10:58,500 --> 00:11:07,000
+The bell counts the same items.
+
+81
+00:11:07,350 --> 00:11:15,850
+Select Open on an alert to go to the source record.
+
+82
+00:11:16,200 --> 00:11:24,700
+The dashboard does not show profit.
+
+83
+00:11:25,050 --> 00:11:33,550
+Use the financial summary in Reports and read its incomplete flags.
+
+84
+00:12:00,000 --> 00:12:08,500
+Engineering and quotation is available to the Technical Director, General Manager, Superadministrator, Design Engineer and Estimator or Quantity Surveyor.
+
+85
+00:12:08,850 --> 00:12:17,350
+Open the portfolio.
+
+86
+00:12:17,700 --> 00:12:26,200
+Each row shows the quotation revision, the project, the client, the status and the gross value.
+
+87
+00:12:26,550 --> 00:12:35,050
+A new quotation starts from the New quotation button.
+
+88
+00:12:35,400 --> 00:12:43,900
+A quotation can start only when a calculation release is effective.
+
+89
+00:12:44,250 --> 00:12:52,750
+Create a draft, then enter the project name and client.
+
+90
+00:12:53,100 --> 00:13:01,600
+The draft holds one or more options.
+
+91
+00:13:01,950 --> 00:13:10,450
+An option is a design alternative.
+
+92
+00:13:10,800 --> 00:13:19,300
+On the Design inputs tab, add a Nailing or Shoring row for each wall or excavation layer.
+
+93
+00:13:19,650 --> 00:13:28,150
+Give each row a clear mark, such as W1.
+
+94
+00:13:28,500 --> 00:13:37,000
+Select the ground class when it applies.
+
+95
+00:13:37,350 --> 00:13:45,850
+Enter the wall, depth, spacing and design values.
+
+96
+00:13:46,200 --> 00:13:54,700
+For Shoring, add each anchor layer separately and enter its strand count and drilling length.
+
+97
+00:13:55,050 --> 00:14:03,550
+Select Calculate.
+
+98
+00:14:03,900 --> 00:14:12,400
+The Calculations tab shows every result with its unit and its formula.
+
+99
+00:14:12,750 --> 00:14:21,250
+Check the nail count, the total drilling, the bar weight, the mesh area, the shotcrete volume and the cage weight.
+
+100
+00:14:21,600 --> 00:14:30,100
+Here is a worked check.
+
+101
+00:14:30,450 --> 00:14:38,950
+A wall is thirty metres long with nails at one point five metres.
+
+102
+00:14:39,300 --> 00:14:47,800
+Thirty divided by one point five is twenty; rounded up, twenty nails.
+
+103
+00:14:48,150 --> 00:14:56,650
+At eight metres of drilling each, the total is one hundred and sixty metres.
+
+104
+00:14:57,000 --> 00:15:05,500
+With half a metre extra per nail, the bar length is eight point five metres per nail, or one hundred and seventy metres in total.
+
+105
+00:15:05,850 --> 00:15:14,350
+At thirty-two millimetres and the steel factor of one hundred and sixty-two, the bar weight is about one thousand one hundred and six kilograms.
+
+106
+00:15:14,700 --> 00:15:23,200
+Confirm the screen result against this work.
+
+107
+00:15:23,550 --> 00:15:32,050
+Open the BOQ and pricing tab.
+
+108
+00:15:32,400 --> 00:15:40,900
+YOS maps the calculated quantities to activities.
+
+109
+00:15:41,250 --> 00:15:49,750
+Review every line: the code, the unit, the design quantity, the include flag, the rate-only flag and the specification.
+
+110
+00:15:50,100 --> 00:15:58,600
+Leave the quoted quantity blank to follow the design, or enter an override with a reason.
+
+111
+00:15:58,950 --> 00:16:07,450
+Shoring mesh is manual because the workbook reference is inconsistent.
+
+112
+00:16:07,800 --> 00:16:16,300
+Enter a confirmed quantity and a reason, or exclude the line with a documented reason.
+
+113
+00:16:16,650 --> 00:16:25,150
+The supply matrix records who supplies each item: YAFRA, the client or the main contractor.
+
+114
+00:16:25,500 --> 00:16:34,000
+Only YAFRA-supplied materials add cost to a cost-based price.
+
+115
+00:16:34,350 --> 00:16:42,850
+Pricing has two modes.
+
+116
+00:16:43,200 --> 00:16:51,700
+Direct pricing uses a unit rate.
+
+117
+00:16:52,050 --> 00:17:00,550
+Cost pricing builds the rate from resources.
+
+118
+00:17:00,900 --> 00:17:09,400
+A consumption resource multiplies cost by quantity.
+
+119
+00:17:09,750 --> 00:17:18,250
+A productivity resource divides hourly cost by output per hour.
+
+120
+00:17:18,600 --> 00:17:27,100
+Overhead, risk, contingency and markup compound in that order.
+
+121
+00:17:27,450 --> 00:17:35,950
+Discount comes before VAT.
+
+122
+00:17:36,300 --> 00:17:44,800
+The comparison tab shows each option side by side: subtotal, discount, VAT, gross, base cost and expected profit.
+
+123
+00:17:45,150 --> 00:17:53,650
+A dash for profit means the option has no cost breakdown.
+
+124
+00:17:54,000 --> 00:17:58,286
+Submit the draft for review.
+
+125
+00:17:58,636 --> 00:18:04,636
+The stages are Technical, Commercial and Management.
+
+126
+00:18:04,986 --> 00:18:12,700
+Each reviewer can approve or return with a note.
+
+127
+00:18:13,050 --> 00:18:21,550
+After approval, a system administrator marks the offer issued, records the client decision, and converts an accepted option to a project.
+
+128
+00:18:21,900 --> 00:18:24,100
+The Quotation tab previews the offer.
+
+129
+00:18:24,450 --> 00:18:26,650
+Export Excel or print to PDF.
+
+130
+00:18:27,000 --> 00:18:29,950
+Mark issued records the issue inside YOS; it does not send the offer to the client.
+
+131
+00:18:30,000 --> 00:18:38,500
+There are two ways to create a project: convert an accepted quotation, or register directly.
+
+132
+00:18:38,850 --> 00:18:47,350
+To convert, open the accepted quotation and select Convert to project.
+
+133
+00:18:47,700 --> 00:18:56,200
+Confirm the project identity and team, then review the transferred BOQ.
+
+134
+00:18:56,550 --> 00:19:05,050
+Enter the signed quantities and rates from the contract.
+
+135
+00:19:05,400 --> 00:19:13,900
+Do not copy an offer value when the signed contract differs.
+
+136
+00:19:14,250 --> 00:19:22,750
+Complete the reconciliation.
+
+137
+00:19:23,100 --> 00:19:31,600
+Choose the signed amount basis, enter the contract VAT, any approved adjustment and the approval reference.
+
+138
+00:19:31,950 --> 00:19:40,450
+The check is BOQ subtotal, plus approved adjustments, minus discount, then VAT.
+
+139
+00:19:40,800 --> 00:19:49,300
+The difference from the signed amount is shown.
+
+140
+00:19:49,650 --> 00:19:58,150
+A difference needs a reason and a reference.
+
+141
+00:19:58,500 --> 00:20:07,000
+For example, a subtotal of four million plus one hundred and twenty thousand, minus eighty thousand, is four million and forty thousand.
+
+142
+00:20:07,350 --> 00:20:15,850
+At fifteen percent VAT, the total is four million six hundred and forty-six thousand.
+
+143
+00:20:16,200 --> 00:20:24,700
+If the contract states a different figure, explain it before you save.
+
+144
+00:20:25,050 --> 00:20:33,550
+Direct registration follows the same fields without a quotation.
+
+145
+00:20:33,900 --> 00:20:42,400
+Complete identity, location, client, contractor, consultant, team, contract dates and payment terms.
+
+146
+00:20:42,750 --> 00:20:51,250
+Add each BOQ activity with its unit, quantity, rate and specification.
+
+147
+00:20:51,600 --> 00:21:00,100
+Assign the responsibility, supply and material matrices.
+
+148
+00:21:00,450 --> 00:21:08,950
+The server rejects a project whose material matrix does not cover a required item.
+
+149
+00:22:10,000 --> 00:22:18,500
+Open Projects and select a project.
+
+150
+00:22:18,850 --> 00:22:27,350
+The detail page shows the contract, the team, the BOQ, progress and links.
+
+151
+00:22:27,700 --> 00:22:36,200
+Progress compares executed quantity with the approved or revised contract quantity.
+
+152
+00:22:36,550 --> 00:22:45,050
+The time status compares elapsed time with progress against the configured thresholds.
+
+153
+00:22:45,400 --> 00:22:53,900
+Each BOQ line keeps a stable identity and a rate history.
+
+154
+00:22:54,250 --> 00:23:02,750
+A rate change does not rewrite old logs.
+
+155
+00:23:03,100 --> 00:23:11,600
+A log keeps the rate effective on its own date.
+
+156
+00:23:11,950 --> 00:23:20,450
+To correct a wrong name, client or team member, use Correct project details and give a reason.
+
+157
+00:23:20,800 --> 00:23:29,300
+The prior values stay in history.
+
+158
+00:23:29,650 --> 00:23:38,150
+To record an approved contract change, use Record approved addendum.
+
+159
+00:23:38,500 --> 00:23:47,000
+Enter the number, reference, effective date, amount change, reason and approval reference.
+
+160
+00:23:47,350 --> 00:23:55,850
+For time, use Record approved EOT with the days, approval date and reference letter.
+
+161
+00:23:56,200 --> 00:24:04,700
+Matrix and BOQ changes use Amend project matrices or Amend BOQ.
+
+162
+00:24:05,050 --> 00:24:13,550
+Both require an approved addendum, an effective date and a reason.
+
+163
+00:24:13,900 --> 00:24:22,400
+Existing lines keep their identifiers and before-and-after values.
+
+164
+00:24:22,750 --> 00:24:31,250
+Attach the signed contract and drawings under Documents and photos.
+
+165
+00:24:31,600 --> 00:24:40,100
+Supported files are PDF, images, text, Word and Excel up to six megabytes.
+
+166
+00:25:40,000 --> 00:25:48,500
+The Site Engineer records Civil daily logs.
+
+167
+00:25:48,850 --> 00:25:57,350
+A coordinator or manager checks them.
+
+168
+00:25:57,700 --> 00:26:06,200
+A check is a management control; it does not hide the record from reports.
+
+169
+00:26:06,550 --> 00:26:15,050
+Open Civil daily log and select the project and report date.
+
+170
+00:26:15,400 --> 00:26:23,900
+Enter the weather, temperature, shift and site status.
+
+171
+00:26:24,250 --> 00:26:32,750
+Enter the work start, work end and break hours.
+
+172
+00:26:33,100 --> 00:26:41,600
+YOS calculates the net hours.
+
+173
+00:26:41,950 --> 00:26:50,450
+Select the BOQ activity and enter the planned and executed quantities.
+
+174
+00:26:50,800 --> 00:26:59,300
+Executed quantity drives progress, earned value and turnover.
+
+175
+00:26:59,650 --> 00:27:08,150
+Enter it from a measured site record, in the BOQ unit.
+
+176
+00:27:08,500 --> 00:27:17,000
+Add manpower lines.
+
+177
+00:27:17,350 --> 00:27:25,850
+Enter the trade, persons, normal hours, overtime hours and hourly rate.
+
+178
+00:27:26,200 --> 00:27:34,700
+The cost is total hours times the rate.
+
+179
+00:27:35,050 --> 00:27:43,550
+The rate is saved on the log, so a later rate change does not rewrite it.
+
+180
+00:27:43,900 --> 00:27:52,400
+Only Project allocation enters project direct cost.
+
+181
+00:27:52,750 --> 00:28:01,250
+Add material movements.
+
+182
+00:28:01,600 --> 00:28:10,100
+Select the material and the allowed supply source.
+
+183
+00:28:10,450 --> 00:28:18,950
+Enter the receipt, the delivery note and the issue.
+
+184
+00:28:19,300 --> 00:28:27,800
+Enter wastage with a reason and a shortage with its effect.
+
+185
+00:28:28,150 --> 00:28:36,650
+A YAFRA diesel receipt needs the actual price per litre.
+
+186
+00:28:37,000 --> 00:28:45,500
+Consumption and wastage cannot exceed the stock.
+
+187
+00:28:45,850 --> 00:28:54,350
+Fuel and material cost belong here, not in the expense section.
+
+188
+00:28:54,700 --> 00:29:03,200
+Add expense lines for subcontract, transport, equipment hire, accommodation, petty cash or other.
+
+189
+00:29:03,550 --> 00:29:12,050
+Use either quantity times unit cost or a direct amount.
+
+190
+00:29:12,400 --> 00:29:20,900
+A subcontract needs a named subcontractor.
+
+191
+00:29:21,250 --> 00:29:29,750
+Add constraints with the cause, start and end time, affected activity, programme effect, action owner and status.
+
+192
+00:29:30,100 --> 00:29:38,600
+Lost hours are calculated.
+
+193
+00:29:38,950 --> 00:29:47,450
+Add HSE and quality records with the record type, description, result, corrective action, photo caption and location tag.
+
+194
+00:29:47,800 --> 00:29:56,300
+A photo needs a caption and a location tag.
+
+195
+00:29:56,650 --> 00:30:05,150
+Select Record entry.
+
+196
+00:30:05,500 --> 00:30:14,000
+The server checks the project, quantities, rates, stock and fuel split.
+
+197
+00:30:14,350 --> 00:30:22,850
+To fix a saved log, select Correct, change the fields and give the reason.
+
+198
+00:30:23,200 --> 00:30:31,700
+The prior revision is kept and the management check resets.
+
+199
+00:31:20,000 --> 00:31:28,500
+Pile and tie-back records capture the field sheet.
+
+200
+00:31:28,850 --> 00:31:37,350
+Choose a project, enter the log or data-sheet number and date, and record concrete deliveries: truck, volume, level, time, slump and cube identifiers.
+
+201
+00:31:37,700 --> 00:31:46,200
+Save, check and print the sheet.
+
+202
+00:31:46,550 --> 00:31:55,050
+The HSE and quality register reads the events from the Civil logs.
+
+203
+00:31:55,400 --> 00:32:03,900
+It does not hold a second copy.
+
+204
+00:32:04,250 --> 00:32:12,750
+If an event is missing, check its parent log.
+
+205
+00:32:13,100 --> 00:32:21,600
+Design, field and reported quantities are different values.
+
+206
+00:32:21,950 --> 00:32:30,450
+Do not overwrite the design quantity with a field measurement.
+
+207
+00:33:30,000 --> 00:33:38,500
+A constraint starts on a Civil log or a Mechanical downtime line.
+
+208
+00:33:38,850 --> 00:33:47,350
+It records the cause, lost time, affected work, effect, action owner and status.
+
+209
+00:33:47,700 --> 00:33:56,200
+Update an action from the source record or the register.
+
+210
+00:33:56,550 --> 00:34:05,050
+The update appends to the history.
+
+211
+00:34:05,400 --> 00:34:13,900
+Report 4 filters the register by date, project, wing, work type and check status.
+
+212
+00:34:14,250 --> 00:34:22,750
+Use it to see the largest lost-hour cause and the open actions.
+
+213
+00:36:00,000 --> 00:36:08,500
+A request records a site need.
+
+214
+00:36:08,850 --> 00:36:17,350
+Open Requests and select New request.
+
+215
+00:36:17,700 --> 00:36:26,200
+Choose the category.
+
+216
+00:36:26,550 --> 00:36:35,050
+Categories include Civil equipment, manpower, material, fuel, procurement, transport, payment and administrative needs, and Mechanical maintenance, spare parts, lubricant, workshop material and mobilization.
+
+217
+00:36:35,400 --> 00:36:43,900
+Some categories allow no project link; spare parts and lubricant require a mobilized equipment link.
+
+218
+00:36:44,250 --> 00:36:52,750
+Enter the summary, priority, required date, work location and significance.
+
+219
+00:36:53,100 --> 00:37:01,600
+For equipment, add the equipment type, crew, work location and needed period.
+
+220
+00:37:01,950 --> 00:37:10,450
+Add item lines with item, unit, quantity and estimated unit cost.
+
+221
+00:37:10,800 --> 00:37:19,300
+Use a catalog item where possible.
+
+222
+00:37:19,650 --> 00:37:28,150
+A free-text item needs a reason.
+
+223
+00:37:28,500 --> 00:37:37,000
+The estimate is the sum of quantity times estimated cost.
+
+224
+00:37:37,350 --> 00:37:45,850
+Submit for project review.
+
+225
+00:37:46,200 --> 00:37:54,700
+A coordinator or manager approves, returns or rejects with a comment.
+
+226
+00:37:55,050 --> 00:38:03,550
+A return goes to the requester for correction.
+
+227
+00:38:03,900 --> 00:38:12,400
+Rejection needs a reason.
+
+228
+00:38:12,750 --> 00:38:21,250
+For equipment, Mechanical allocates an available asset for the requested type and dates.
+
+229
+00:38:21,600 --> 00:38:30,100
+If the asset is not yet on site, the request waits for mobilization; then Mechanical confirms it.
+
+230
+00:38:30,450 --> 00:38:38,950
+Supply prices every line with the source, supplier, unit price, currency, lead time and references.
+
+231
+00:38:39,300 --> 00:38:47,800
+Pricing is separate from approval.
+
+232
+00:38:48,150 --> 00:38:56,650
+The summed ETB price selects the approval band.
+
+233
+00:38:57,000 --> 00:39:05,500
+A returned request clears the prices, so Supply prices it again.
+
+234
+00:39:05,850 --> 00:39:14,350
+Approval bands use wing, category and either amount or significance.
+
+235
+00:39:14,700 --> 00:39:23,200
+Steps run in order and can name a role or one active account.
+
+236
+00:39:23,550 --> 00:39:32,050
+A substitute role prevents self-approval.
+
+237
+00:39:32,400 --> 00:39:40,900
+A missing band leaves the request waiting for configuration; it does not skip approval.
+
+238
+00:39:41,250 --> 00:39:49,750
+When the request reaches processing, the responsible wing fulfils it and records the movement.
+
+239
+00:39:50,100 --> 00:39:58,600
+The final status is completed.
+
+240
+00:40:40,000 --> 00:40:48,500
+Supply sees requests awaiting pricing and the records needed to process them.
+
+241
+00:40:48,850 --> 00:40:57,350
+Price every line.
+
+242
+00:40:57,700 --> 00:41:06,200
+Use exact supplier and quotation references.
+
+243
+00:41:06,550 --> 00:41:15,050
+Stock is recorded on the Civil daily log.
+
+244
+00:41:15,400 --> 00:41:23,900
+The ledger shows opening balance, receipt, issue, wastage, shortage, closing balance and material cost.
+
+245
+00:41:24,250 --> 00:41:32,750
+A receipt needs a delivery note.
+
+246
+00:41:33,100 --> 00:41:41,600
+A YAFRA diesel receipt needs its price.
+
+247
+00:41:41,950 --> 00:41:50,450
+The material stock report exports the filtered ledger.
+
+248
+00:41:50,800 --> 00:41:59,300
+Use it to find a negative balance, an unpriced receipt or a blocking shortage.
+
+249
+00:41:59,650 --> 00:42:08,150
+An unpriced record stays visible; do not invent a price to hide it.
+
+250
+00:42:50,000 --> 00:42:58,500
+The Mechanical Manager registers equipment against an equipment type.
+
+251
+00:42:58,850 --> 00:43:07,350
+Enter the asset ID, name, ownership, project and initial meter.
+
+252
+00:43:07,700 --> 00:43:16,200
+A rented asset needs the approved quotation, supplier and hire dates.
+
+253
+00:43:16,550 --> 00:43:25,050
+The idle percentage and handling rate come from configuration.
+
+254
+00:43:25,400 --> 00:43:33,900
+Record a daily report for an asset, project and date.
+
+255
+00:43:34,250 --> 00:43:42,750
+Enter the meter start and end, then the operating, idle, downtime and standby hours.
+
+256
+00:43:43,100 --> 00:43:51,600
+The meter change must equal the four buckets.
+
+257
+00:43:51,950 --> 00:44:00,450
+A report that does not balance is rejected.
+
+258
+00:44:00,800 --> 00:44:09,300
+Enter the production quantity.
+
+259
+00:44:09,650 --> 00:44:18,150
+The effective production standard gives the performance index when the metric and unit match.
+
+260
+00:44:18,500 --> 00:44:27,000
+Enter the total fuel and split it across the BOQ activities where it was used.
+
+261
+00:44:27,350 --> 00:44:35,850
+The split must equal the total.
+
+262
+00:44:36,200 --> 00:44:44,700
+Add a variance remark when the configured tolerance is exceeded.
+
+263
+00:44:45,050 --> 00:44:53,550
+Add operating cost lines for lubricant, bits, wear parts, spare parts, repairs, mobilization, operator and crew, or other.
+
+264
+00:44:53,900 --> 00:45:02,400
+Fuel stays in the fuel ledger.
+
+265
+00:45:02,750 --> 00:45:11,250
+When downtime is above zero, record the cause side, corrective action, action owner and status.
+
+266
+00:45:11,600 --> 00:45:20,100
+Correct a saved report through the correction flow.
+
+267
+00:45:20,450 --> 00:45:28,950
+The saved rate, meter and assignment stay linked, and the check resets.
+
+268
+00:45:29,300 --> 00:45:37,800
+Production standards are effective-dated.
+
+269
+00:45:38,150 --> 00:45:46,650
+A report keeps the standard that applied on its date.
+
+270
+00:47:10,000 --> 00:47:18,500
+Diesel is stock with a receipt price and an issue.
+
+271
+00:47:18,850 --> 00:47:27,350
+Record receipts on the Civil log with the delivery note and actual price.
+
+272
+00:47:27,700 --> 00:47:36,200
+Record use on the Mechanical report as a total and an activity split.
+
+273
+00:47:36,550 --> 00:47:45,050
+Report 6 compares issued and used diesel by project and date.
+
+274
+00:47:45,400 --> 00:47:53,900
+It shows the configured tolerance, the FIFO cost of a YAFRA issue and any remark.
+
+275
+00:47:54,250 --> 00:48:02,750
+It also shows litres per BOQ unit and compares soil-nail drilling with the two point five litres per metre reference when applicable.
+
+276
+00:48:03,100 --> 00:48:11,600
+Historical fuel without a receipt price stays unpriced.
+
+277
+00:48:11,950 --> 00:48:20,450
+Historical logs without an activity split stay unallocated.
+
+278
+00:48:20,800 --> 00:48:29,300
+Neither is filled by assumption.
+
+279
+00:49:30,000 --> 00:49:38,500
+Maintenance work orders cover preventive maintenance, breakdown repair and inspection.
+
+280
+00:49:38,850 --> 00:49:47,350
+Select the equipment, event type, fault code and start time.
+
+281
+00:49:47,700 --> 00:49:56,200
+The work order number is generated.
+
+282
+00:49:56,550 --> 00:50:05,050
+Close the order with the end time, calculated downtime, labour hours and cost, linked spare-parts requests, root cause for a breakdown, return-to-service date and meter, and an approver.
+
+283
+00:50:05,400 --> 00:50:13,900
+Labour is counted once in the cost reports.
+
+284
+00:50:14,250 --> 00:50:22,750
+Parts stay in their requests.
+
+285
+00:50:23,100 --> 00:50:31,600
+Downtime is excluded from equipment charges.
+
+286
+00:52:00,000 --> 00:52:08,500
+Turnover is executed Civil quantity times the contract rate effective on the log date.
+
+287
+00:52:08,850 --> 00:52:17,350
+Manpower cost is total hours times the saved rate.
+
+288
+00:52:17,700 --> 00:52:26,200
+Equipment cost is operating hours times the saved rate, plus idle hours at the configured percentage.
+
+289
+00:52:26,550 --> 00:52:35,050
+Material and fuel costs come from YAFRA issues valued first in, first out.
+
+290
+00:52:35,400 --> 00:52:43,900
+Subcontract and other site expenses come from the Civil expense lines.
+
+291
+00:52:44,250 --> 00:52:52,750
+Direct cost is the sum of those components.
+
+292
+00:52:53,100 --> 00:53:01,600
+Overhead is a percentage of direct cost, or recorded actual indirect cost.
+
+293
+00:53:01,950 --> 00:53:10,450
+Total expense is direct cost plus overhead.
+
+294
+00:53:10,800 --> 00:53:19,300
+Gross profit is turnover minus total expense.
+
+295
+00:53:19,650 --> 00:53:28,150
+Margin is profit divided by turnover.
+
+296
+00:53:28,500 --> 00:53:37,000
+Profit stays blank when a rate is missing or overhead is not calculated.
+
+297
+00:53:37,350 --> 00:53:45,850
+A blank is a warning, not a zero.
+
+298
+00:55:40,000 --> 00:55:48,500
+Open Reports and set the filters: from, through, project, wing, work type, equipment and check status.
+
+299
+00:55:48,850 --> 00:55:57,350
+Week is Monday through Sunday.
+
+300
+00:55:57,700 --> 00:56:06,200
+Dates include both ends.
+
+301
+00:56:06,550 --> 00:56:15,050
+Preview the report before you export.
+
+302
+00:56:15,400 --> 00:56:23,900
+The preview, Excel and print view use the same rows.
+
+303
+00:56:24,250 --> 00:56:32,750
+Period reports cover daily, current week, project weekly sheet, monthly, annual and custom range.
+
+304
+00:56:33,100 --> 00:56:41,600
+The financial summary shows turnover, cost components, overhead, profit and the counts of missing rates and unchecked logs.
+
+305
+00:56:41,950 --> 00:56:50,450
+Report 4 is the delay and constraints register.
+
+306
+00:56:50,800 --> 00:56:59,300
+Report 6 is fuel issue and use.
+
+307
+00:56:59,650 --> 00:57:08,150
+Report 7 is actual indirect costs.
+
+308
+00:57:08,500 --> 00:57:17,000
+Detail reports cover Civil expenses, Civil manpower and Mechanical operating costs.
+
+309
+00:57:17,350 --> 00:57:25,850
+Management charts show turnover and expenses, cost composition and check status.
+
+310
+00:57:26,200 --> 00:57:34,700
+Read the incomplete counts before the totals.
+
+311
+00:57:35,050 --> 00:57:43,550
+Quotation analytics show offer status, acceptance, pipeline, value by work type, profitability and variance between design, quotation, contract and execution.
+
+312
+00:57:43,900 --> 00:57:52,400
+If a number looks wrong, reopen the source record, check the rate snapshot, the date and the check status.
+
+313
+00:59:20,000 --> 00:59:28,500
+Project closing consolidates the contract, addenda, BOQ execution, Civil and Mechanical costs, stock and fuel, equipment performance, constraints and assigned indirect costs.
+
+314
+00:59:28,850 --> 00:59:37,350
+Filter to the project and its full period.
+
+315
+00:59:37,700 --> 00:59:46,200
+Preview the reports.
+
+316
+00:59:46,550 --> 00:59:55,050
+Clear every missing rate and unpriced line.
+
+317
+00:59:55,400 --> 01:00:03,900
+Review unchecked logs, open requests and open work orders.
+
+318
+01:00:04,250 --> 01:00:12,750
+Then export the closing workbook and print the pack.
+
+319
+01:00:13,100 --> 01:00:21,600
+The closing report does not certify completion and does not close the project.
+
+320
+01:00:21,950 --> 01:00:30,450
+It shows what is captured and what is missing.
+
+321
+01:01:30,000 --> 01:01:38,500
+Most problems have a small cause.
+
+322
+01:01:38,850 --> 01:01:47,350
+A request waits because no approval band matches.
+
+323
+01:01:47,700 --> 01:01:56,200
+A report total is wrong because a filter is wrong or a rate is missing.
+
+324
+01:01:56,550 --> 01:02:05,050
+A material movement is rejected because the delivery note or source is missing.
+
+325
+01:02:05,400 --> 01:02:13,900
+A Mechanical report is rejected because the meter does not balance or the fuel split does not equal the total.
+
+326
+01:02:14,250 --> 01:02:22,750
+A fuel cost is missing because the receipt has no price.
+
+327
+01:02:23,100 --> 01:02:31,600
+A project is missing because the account has no assignment.
+
+328
+01:02:31,950 --> 01:02:40,450
+For each one, go to the source, read the exact message, correct the cause and save again.
+
+329
+01:02:40,800 --> 01:02:49,300
+Do not create a second record to avoid a validation.
+
+330
+01:03:30,000 --> 01:03:38,500
+You have now seen the complete YOS user workflow: design, quotation, contract, project, daily records, requests, supply, equipment, fuel, maintenance, reports and closing.
+
+331
+01:03:38,850 --> 01:03:47,350
+Use the quick reference card for your role.
+
+332
+01:03:47,700 --> 01:03:56,200
+Practise in the training database with the exercises.
+
+333
+01:03:56,550 --> 01:04:05,050
+When you enter a record, remember that it becomes the source for every report that follows.

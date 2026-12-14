@@ -1,0 +1,18 @@
+{
+  "name": "yafra-operating-system",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "start:uat": "node scripts/start-uat.mjs",
+    "test": "node tests/quotations.mjs && node tests/structure-smoke.mjs && node tests/operations-e2e.mjs && node tests/operations-e2e.mjs --superadmin",
+    "test:operations": "node tests/operations-e2e.mjs",
+    "test:uat": "node tests/operations-e2e.mjs --persist",
+    "uat:status": "node scripts/uat-status.mjs",
+    "docs:sidebar": "node scripts/build-sidebar-guide.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

@@ -1,0 +1,1087 @@
+1
+00:00:00,000 --> 00:00:08,500
+Welcome to the YOS system administrator training.
+
+2
+00:00:08,850 --> 00:00:17,350
+This course is for the Technical Director, the General Manager, the Superadministrator and the people who support the YOS application.
+
+3
+00:00:17,700 --> 00:00:26,200
+You will learn how YOS is built, how to start and protect it, how accounts and project access work, how
+
+4
+00:00:26,550 --> 00:00:35,050
+to configure the company rules, how to control the engineering calculation rules, and how to investigate and recover from problems.
+
+5
+00:00:35,400 --> 00:00:43,900
+This course uses the isolated training database.
+
+6
+00:00:44,250 --> 00:00:52,750
+Do not change the live company database during training.
+
+7
+00:01:30,000 --> 00:01:38,500
+YOS is one Node.js process, one SQLite database and a set of browser files.
+
+8
+00:01:38,850 --> 00:01:47,350
+The runtime is Node twenty-two point thirteen or newer.
+
+9
+00:01:47,700 --> 00:01:56,200
+It uses the built-in SQLite module, so there is no package download.
+
+10
+00:01:56,550 --> 00:02:05,050
+The server is a plain Node HTTP server.
+
+11
+00:02:05,400 --> 00:02:13,900
+It serves the browser files and handles the API.
+
+12
+00:02:14,250 --> 00:02:22,750
+The browser files are ordered classic scripts with no bundler and no build step.
+
+13
+00:02:23,100 --> 00:02:31,600
+The index file lists the load order, and the init file starts the first render after all scripts load.
+
+14
+00:02:31,950 --> 00:02:40,450
+The database is a single file in the data folder.
+
+15
+00:02:40,800 --> 00:02:49,300
+Uploaded files are in the attachments folder.
+
+16
+00:02:49,650 --> 00:02:58,150
+The browser loads a bootstrap payload at sign-in: the user, the active accounts, the assignments and a project-scoped copy of the state.
+
+17
+00:02:58,500 --> 00:03:07,000
+It keeps a working copy in memory.
+
+18
+00:03:07,350 --> 00:03:15,850
+A save sends the state, the last revision and a reconciliation value.
+
+19
+00:03:16,200 --> 00:03:24,700
+The server checks the revision, the role and the business rules.
+
+20
+00:03:25,050 --> 00:03:33,550
+It merges only what the account may change.
+
+21
+00:03:33,900 --> 00:03:42,400
+A stale or out-of-scope save is rejected.
+
+22
+00:03:42,750 --> 00:03:51,250
+Accounts, sessions, audit, attachments and project grants have their own tables.
+
+23
+00:03:51,600 --> 00:04:00,100
+Quotations and calculation releases have their own tables too, separate from the main state.
+
+24
+00:04:00,450 --> 00:04:08,950
+Passwords use scrypt with a salt.
+
+25
+00:04:09,300 --> 00:04:17,800
+The session token is random, and only its hash is stored.
+
+26
+00:04:18,150 --> 00:04:26,650
+The cookie is HttpOnly and SameSite Strict.
+
+27
+00:04:27,000 --> 00:04:35,500
+The server binds to loopback, not to the network.
+
+28
+00:04:35,850 --> 00:04:44,350
+Role and project grant decide what a user sees.
+
+29
+00:04:44,700 --> 00:04:53,200
+Technical Director, General Manager and Superadministrator have company-wide scope.
+
+30
+00:04:53,550 --> 00:05:02,050
+Others need an assignment or a grant.
+
+31
+00:05:02,400 --> 00:05:06,958
+The architecture has limits.
+
+32
+00:05:07,308 --> 00:05:15,808
+It is one process for one company on one computer.
+
+33
+00:05:16,158 --> 00:05:24,658
+It has no email, no external queue and no built-in backup schedule.
+
+34
+00:05:25,008 --> 00:05:32,983
+It is not hardened for internet exposure.
+
+35
+00:05:40,000 --> 00:05:48,500
+Check the Node version first.
+
+36
+00:05:48,850 --> 00:05:57,350
+Run node with the version flag.
+
+37
+00:05:57,700 --> 00:06:06,200
+It must report twenty-two point thirteen or newer.
+
+38
+00:06:06,550 --> 00:06:15,050
+Start YOS from the project folder with the start command.
+
+39
+00:06:15,400 --> 00:06:23,900
+The console prints the local address.
+
+40
+00:06:24,250 --> 00:06:32,750
+Open that address in a browser on the same computer.
+
+41
+00:06:33,100 --> 00:06:41,600
+The port defaults to three thousand.
+
+42
+00:06:41,950 --> 00:06:50,450
+Set the port variable to change it.
+
+43
+00:06:50,800 --> 00:06:59,300
+The data folder defaults to the data directory.
+
+44
+00:06:59,650 --> 00:07:08,150
+Set the data-directory variable to move it.
+
+45
+00:07:08,500 --> 00:07:17,000
+The business time zone defaults to Addis Ababa.
+
+46
+00:07:17,350 --> 00:07:25,850
+Set the time-zone variable only when the company operates in another zone.
+
+47
+00:07:26,200 --> 00:07:34,700
+On a new database, the server creates the data folder, the tables, the initial settings, the catalogs and the accounts.
+
+48
+00:07:35,050 --> 00:07:43,550
+The initial accounts must change their temporary password at first sign-in.
+
+49
+00:07:43,900 --> 00:07:52,400
+Change the initial password before the first operational start.
+
+50
+00:07:52,750 --> 00:08:01,250
+The README default is public.
+
+51
+00:08:01,600 --> 00:08:10,100
+To shut down, ask users to sign out and stop entry.
+
+52
+00:08:10,450 --> 00:08:18,950
+Press Control C in the server terminal.
+
+53
+00:08:19,300 --> 00:08:27,800
+Wait for the process to exit.
+
+54
+00:08:28,150 --> 00:08:36,650
+A consistent file copy is made while the server is stopped.
+
+55
+00:08:37,000 --> 00:08:45,500
+Training uses separate commands and a separate database.
+
+56
+00:08:45,850 --> 00:08:54,350
+The persistent UAT command keeps its records under the UAT data folder.
+
+57
+00:08:54,700 --> 00:09:03,200
+The start-UAT command serves that database on port three thousand three hundred and thirty-eight.
+
+58
+00:09:03,550 --> 00:09:12,050
+The normal application on port three thousand is untouched.
+
+59
+00:09:12,400 --> 00:09:20,900
+Never demonstrate on the operational database.
+
+60
+00:09:21,250 --> 00:09:29,750
+If both administrator accounts are inaccessible, stop the server and run the reset script for the Technical Director or the General Manager.
+
+61
+00:09:30,100 --> 00:09:38,600
+It rotates only an active administrator password, revokes sessions, records an audit entry and prints a temporary password once.
+
+62
+00:09:38,950 --> 00:09:41,150
+Common startup failures are simple.
+
+63
+00:09:41,500 --> 00:09:44,608
+An older Node version cannot load the SQLite module.
+
+64
+00:09:44,958 --> 00:09:47,158
+A busy port stops the server.
+
+65
+00:09:47,508 --> 00:09:49,925
+A wrong data path stops folder creation.
+
+66
+00:09:50,000 --> 00:09:58,500
+The Superadministrator has company-wide project scope and access to every operational and administrative area.
+
+67
+00:09:58,850 --> 00:10:07,350
+The role can create accounts, including another Superadministrator once one exists, create custom roles, change configuration and quotation rules, enter and correct operational records, check logs, advance requests and open the audit log.
+
+68
+00:10:07,700 --> 00:10:16,200
+The Superadministrator does not bypass business validation.
+
+69
+00:10:16,550 --> 00:10:25,050
+Required fields, unit checks, meter balance, fuel split and approval steps still apply.
+
+70
+00:10:25,400 --> 00:10:33,900
+Every write is audited with the real account identity.
+
+71
+00:10:34,250 --> 00:10:42,750
+A Superadministrator can also approve a calculation release alone.
+
+72
+00:10:43,100 --> 00:10:51,600
+That is a control decision.
+
+73
+00:10:51,950 --> 00:11:00,450
+Use it only when the business accepts that risk.
+
+74
+00:11:00,800 --> 00:11:09,300
+The Perform workflow as control lets an administrator work as an operational role without losing the administrator identity or the company-wide scope.
+
+75
+00:11:09,650 --> 00:11:18,150
+Opening an administration page returns the session to Superadministrator authority.
+
+76
+00:11:18,500 --> 00:11:27,000
+Use it to test a role's real experience.
+
+77
+00:12:20,000 --> 00:12:28,500
+Open User accounts.
+
+78
+00:12:28,850 --> 00:12:37,350
+The page has four working areas: account creation, Custom roles, Accounts and Project assignments.
+
+79
+00:12:37,700 --> 00:12:46,200
+To create an account, enter a username, a display name and a role.
+
+80
+00:12:46,550 --> 00:12:55,050
+The server shows a temporary password once.
+
+81
+00:12:55,400 --> 00:13:03,900
+Give it privately.
+
+82
+00:13:04,250 --> 00:13:12,750
+The person must change it at first sign-in.
+
+83
+00:13:13,100 --> 00:13:21,600
+Role limits matter.
+
+84
+00:13:21,950 --> 00:13:30,450
+A Technical Director can create non-administrator roles.
+
+85
+00:13:30,800 --> 00:13:39,300
+A General Manager can create ordinary roles, including Technical Director and General Manager accounts.
+
+86
+00:13:39,650 --> 00:13:48,150
+Only a Superadministrator creates another Superadministrator, except the first one, which the Technical Director or General Manager can create while none exists.
+
+87
+00:13:48,500 --> 00:13:57,000
+If every Superadministrator is inactive, the same two roles can recover an existing account.
+
+88
+00:13:57,350 --> 00:14:05,850
+A custom role is a display name on one permission template.
+
+89
+00:14:06,200 --> 00:14:14,700
+It has exactly that template's permissions and cannot use the Superadministrator template.
+
+90
+00:14:15,050 --> 00:14:23,550
+Changing a role name or template updates assigned accounts and signs them out.
+
+91
+00:14:23,900 --> 00:14:32,400
+The account list supports reset, deactivate and reactivate.
+
+92
+00:14:32,750 --> 00:14:41,250
+Deactivation is blocked for a user with active project or open-action assignments and for the last active system administrator.
+
+93
+00:14:41,600 --> 00:14:50,100
+Project assignments grant a user a project.
+
+94
+00:14:50,450 --> 00:14:58,950
+Executives with company-wide scope are not in the list.
+
+95
+00:14:59,300 --> 00:15:07,800
+Revoking a grant does not remove a direct Manager or Engineer assignment.
+
+96
+00:15:08,150 --> 00:15:16,650
+Test every role with a real test account and only the projects it should see.
+
+97
+00:16:20,000 --> 00:16:28,500
+Open Configuration.
+
+98
+00:16:28,850 --> 00:16:37,350
+The page has four sections: Authority and cost, Purchase approvals, Revenue targets, and Catalogs and rates.
+
+99
+00:16:37,700 --> 00:16:46,200
+Authority and cost holds the project creation role, the contract change approver, the equipment income status roles, the idle percentage and its
+
+100
+00:16:46,550 --> 00:16:55,050
+effective date, the rental handling rate, the overhead method and rate, the fuel tolerances, the time-status thresholds and the pending escalation threshold.
+
+101
+00:16:55,400 --> 00:17:03,900
+The idle rate is effective-dated.
+
+102
+00:17:04,250 --> 00:17:12,750
+A prior report keeps its saved percentage.
+
+103
+00:17:13,100 --> 00:17:21,600
+A future date does not change today's charge.
+
+104
+00:17:21,950 --> 00:17:30,450
+The overhead method is percentage or actual.
+
+105
+00:17:30,800 --> 00:17:39,300
+Percentage uses direct cost times the rate.
+
+106
+00:17:39,650 --> 00:17:48,150
+Actual uses recorded indirect costs.
+
+107
+00:17:48,500 --> 00:17:57,000
+At project scope, actual overhead is not calculated while unallocated company costs exist.
+
+108
+00:17:57,350 --> 00:18:05,850
+The fuel issue and use tolerance controls when a fuel difference needs a remark and when Report 6 flags a difference.
+
+109
+00:18:06,200 --> 00:18:14,700
+The soil-nail tolerance flags a value above two point five litres per metre.
+
+110
+00:18:15,050 --> 00:18:23,550
+Neither has an assumed default.
+
+111
+00:18:23,900 --> 00:18:32,400
+The time thresholds set the at-risk and delayed status.
+
+112
+00:18:32,750 --> 00:18:41,250
+The default is five and fifteen percentage points.
+
+113
+00:18:41,600 --> 00:18:50,100
+Record actual indirect costs under Indirect costs.
+
+114
+00:18:50,450 --> 00:18:58,950
+A cost with a project attribution is direct to that project.
+
+115
+00:18:59,300 --> 00:19:07,800
+A cost without one stays unallocated.
+
+116
+00:19:08,150 --> 00:19:16,650
+It is counted once at company level and is never spread by formula.
+
+117
+00:19:17,000 --> 00:19:25,500
+After a change, open a record that uses the value and confirm it.
+
+118
+00:19:25,850 --> 00:19:34,350
+Then open an old record and confirm its snapshot did not change.
+
+119
+00:21:00,000 --> 00:21:08,500
+Catalogs hold the reference data: work types, request categories, responsibility items, supply items, equipment types, manpower trades, materials, fault codes and ground classes.
+
+120
+00:21:08,850 --> 00:21:17,350
+To add an item, open the catalog, select Add entry, complete the fields and enter why it is being added.
+
+121
+00:21:17,700 --> 00:21:26,200
+New items are append-only.
+
+122
+00:21:26,550 --> 00:21:35,050
+Rates support revisions.
+
+123
+00:21:35,400 --> 00:21:43,900
+Select Revise rate, enter the new rate, the effective date, the reason and the approval reference.
+
+124
+00:21:44,250 --> 00:21:52,750
+A log keeps its rate snapshot, so a revision does not rewrite history.
+
+125
+00:21:53,100 --> 00:22:01,600
+Do not invent an effective date for a supplied workbook rate.
+
+126
+00:22:01,950 --> 00:22:10,450
+Adding a work type makes it available to projects and quotations only after it exists in the catalog and a release uses it.
+
+127
+00:22:10,800 --> 00:22:19,300
+A release is rejected when an active template or activity uses a work type that is missing.
+
+128
+00:22:19,650 --> 00:22:28,150
+Master data is not a correction tool.
+
+129
+00:22:28,500 --> 00:22:37,000
+Do not rename a catalog item to fix one project record.
+
+130
+00:22:37,350 --> 00:22:45,850
+Correct the source record.
+
+131
+00:24:40,000 --> 00:24:48,500
+The approval engine selects a band by wing, category and either amount or significance.
+
+132
+00:24:48,850 --> 00:24:57,350
+Create a band with the wing, category, basis, minimum and maximum, or a significance label.
+
+133
+00:24:57,700 --> 00:25:06,200
+Add ordered steps.
+
+134
+00:25:06,550 --> 00:25:15,050
+A step can target a role or one active account.
+
+135
+00:25:15,400 --> 00:25:23,900
+A substitute role protects against self-approval.
+
+136
+00:25:24,250 --> 00:25:32,750
+The minimum is inclusive.
+
+137
+00:25:33,100 --> 00:25:41,600
+The maximum is exclusive.
+
+138
+00:25:41,950 --> 00:25:50,450
+A blank maximum means no upper limit.
+
+139
+00:25:50,800 --> 00:25:59,300
+A missing band leaves the request waiting at pending purchase approval with a configuration warning.
+
+140
+00:25:59,650 --> 00:26:08,150
+It does not skip approval.
+
+141
+00:26:08,500 --> 00:26:17,000
+To test, create low, middle and high value requests in the training database and confirm each stops at the intended approver.
+
+142
+00:27:30,000 --> 00:27:38,500
+This is the most sensitive configuration area.
+
+143
+00:27:38,850 --> 00:27:47,350
+The quotation rules contain parameters, template inputs, formulas, BOQ activities, templates, ground classes, supply defaults and reviewer roles.
+
+144
+00:27:47,700 --> 00:27:56,200
+Parameters have a code, value, unit, scope and active flag.
+
+145
+00:27:56,550 --> 00:28:05,050
+They apply in this order: company default, work-type scope, template scope, quotation override, then the approved release snapshot.
+
+146
+00:28:05,400 --> 00:28:13,900
+The formula language is restricted.
+
+147
+00:28:14,250 --> 00:28:22,750
+It supports addition, subtraction, multiplication, division, exponent, comparisons, and the functions IF, ROUND, ROUNDUP, ROUNDDOWN, MIN, MAX, SUM, SQRT, PI, AND and OR.
+
+148
+00:28:23,100 --> 00:28:31,600
+It does not run JavaScript.
+
+149
+00:28:31,950 --> 00:28:40,450
+The engine checks units.
+
+150
+00:28:40,800 --> 00:28:49,300
+Metres, millimetres, centimetres, square metres, cubic metres, kilograms, kg per metre, percent, factor, count, lump sum and degrees are supported.
+
+151
+00:28:49,650 --> 00:28:58,150
+It rejects incompatible units, division by zero, unknown functions, circular references and a non-integer exponent above twelve.
+
+152
+00:28:58,500 --> 00:29:07,000
+A formula is limited to one thousand two hundred characters.
+
+153
+00:29:07,350 --> 00:29:15,850
+That is a safety limit, not a design target.
+
+154
+00:29:16,200 --> 00:29:24,700
+To change a multiplier, first record the current result for a test wall.
+
+155
+00:29:25,050 --> 00:29:33,550
+Change the parameter.
+
+156
+00:29:33,900 --> 00:29:42,400
+Run Test calculations with the same inputs.
+
+157
+00:29:42,750 --> 00:29:51,250
+Compare the result independently.
+
+158
+00:29:51,600 --> 00:30:00,100
+Enter the change reason.
+
+159
+00:30:00,450 --> 00:30:08,950
+Propose a release with an effective date.
+
+160
+00:30:09,300 --> 00:30:17,800
+A second manager approves with an independent reference.
+
+161
+00:30:18,150 --> 00:30:26,650
+For example, changing the reinforcement allowance from three to five percent raises the bar weight from about one thousand one hundred and
+
+162
+00:30:27,000 --> 00:30:35,500
+six kilograms to one thousand one hundred and twenty-eight kilograms for the same one hundred and seventy metres of thirty-two millimetre bar.
+
+163
+00:30:35,850 --> 00:30:44,350
+Design templates group inputs and formulas.
+
+164
+00:30:44,700 --> 00:30:53,200
+Each template has a work type, inputs, formulas and BOQ activities.
+
+165
+00:30:53,550 --> 00:31:02,050
+BOQ activities map to a fixed, calculated, manual or rate source.
+
+166
+00:31:02,400 --> 00:31:10,900
+A grouping expands one item per distinct value, such as a pile diameter.
+
+167
+00:31:11,250 --> 00:31:19,750
+A choice restricts a pricing family, such as combined or split.
+
+168
+00:31:20,100 --> 00:31:28,600
+Shoring mesh is manual because the workbook reference is inconsistent.
+
+169
+00:31:28,950 --> 00:31:37,450
+Keep it manual until engineering confirms a rule.
+
+170
+00:31:37,800 --> 00:31:46,300
+The pricing order is fixed: resource cost, overhead, risk, contingency, markup, unit rounding, line amount, subtotal, discount, net, VAT, gross.
+
+171
+00:31:46,650 --> 00:31:55,150
+You configure the percentages and the money digits.
+
+172
+00:31:55,500 --> 00:32:04,000
+You do not configure the order.
+
+173
+00:32:04,350 --> 00:32:12,850
+To release, review the full rule set, enter an effective date and a change reason, and propose the release.
+
+174
+00:32:13,200 --> 00:32:21,700
+A second manager opens release history, enters an independent validation reference and approves or rejects.
+
+175
+00:32:22,050 --> 00:32:30,550
+The proposer and approver must differ unless the approver is a Superadministrator.
+
+176
+00:32:30,900 --> 00:32:39,400
+A future release applies on its business date.
+
+177
+00:32:39,750 --> 00:32:48,250
+A new offer uses the current release.
+
+178
+00:32:48,600 --> 00:32:57,100
+An existing draft keeps its release until refreshed with a reason.
+
+179
+00:32:57,450 --> 00:33:05,950
+An approved offer is frozen.
+
+180
+00:33:06,300 --> 00:33:14,800
+The supplied rules are inactive until approved.
+
+181
+00:33:15,150 --> 00:33:23,650
+Do not approve them before engineering and commercial review.
+
+182
+00:33:24,000 --> 00:33:32,500
+Validate the shoring foundation sign, the concrete-bearing lengths, the stiffener spacing and the AH52 waler volume.
+
+183
+00:35:40,000 --> 00:35:48,500
+Production standards set the expected output per hour for an equipment type and metric.
+
+184
+00:35:48,850 --> 00:35:57,350
+Open Production standards, select the equipment type, metric and unit, enter the standard per hour and the effective date, and save.
+
+185
+00:35:57,700 --> 00:36:06,200
+Standards are append-only and effective-dated.
+
+186
+00:36:06,550 --> 00:36:15,050
+A report keeps the standard that applied on its date.
+
+187
+00:36:15,400 --> 00:36:23,900
+The performance index is calculated only when metric and unit match.
+
+188
+00:36:24,250 --> 00:36:32,750
+Otherwise it stays unscored.
+
+189
+00:36:33,100 --> 00:36:41,600
+Verify with a test asset and a daily report.
+
+190
+00:36:41,950 --> 00:36:50,450
+Then change the standard with a later effective date and confirm the old report keeps the old value.
+
+191
+00:38:20,000 --> 00:38:28,500
+The administrator controls the overhead method and rate, the idle percentage, the handling rate, the reference rates, the revenue targets and the indirect cost heads.
+
+192
+00:38:28,850 --> 00:38:37,350
+A rate change uses Revise rate with a real effective date and a reason.
+
+193
+00:38:37,700 --> 00:38:46,200
+Do not backdate to hide a change.
+
+194
+00:38:46,550 --> 00:38:55,050
+Verify a financial report with a controlled fixture.
+
+195
+00:38:55,400 --> 00:39:03,900
+Use one BOQ line at a known rate, one Civil log with known quantity and manpower, one Mechanical log with a known rate and hours, one material issue and one expense.
+
+196
+00:39:04,250 --> 00:39:12,750
+Set a known overhead rate.
+
+197
+00:39:13,100 --> 00:39:21,600
+Run the daily financial summary and compare each component with your own calculation.
+
+198
+00:39:21,950 --> 00:39:30,450
+The automated operations test uses this fixture: turnover five hundred, manpower two thousand five hundred, equipment ten thousand, Civil expense thirty, Mechanical
+
+199
+00:39:30,800 --> 00:39:39,300
+direct cost fifty, overhead one thousand two hundred and fifty-three, and gross profit minus thirteen thousand two hundred and eighty-three Ethiopian Birr.
+
+200
+00:39:39,650 --> 00:39:48,150
+Profit stays blank when a rate is missing or overhead is not calculated.
+
+201
+00:39:48,500 --> 00:39:57,000
+A blank is the correct answer for an incomplete record set.
+
+202
+00:39:57,350 --> 00:40:05,850
+The contract reconciliation also has controls.
+
+203
+00:40:06,200 --> 00:40:14,700
+The BOQ subtotal uses rounded quantity times rate per line.
+
+204
+00:40:15,050 --> 00:40:23,550
+The VAT basis is confirmed.
+
+205
+00:40:23,900 --> 00:40:32,400
+An adjustment and a difference need a reason and a reference.
+
+206
+00:40:32,750 --> 00:40:41,250
+A converted offer keeps the accepted design quantity on each line.
+
+207
+00:42:30,000 --> 00:42:38,500
+Every record carries an identifier, the creating account, the role and the time.
+
+208
+00:42:38,850 --> 00:42:47,350
+Corrections and approvals append history.
+
+209
+00:42:47,700 --> 00:42:56,200
+The server rejects a rewritten history or a changed before-and-after snapshot.
+
+210
+00:42:56,550 --> 00:43:05,050
+Audit sources depend on the question.
+
+211
+00:43:05,400 --> 00:43:13,900
+The record history shows the field change.
+
+212
+00:43:14,250 --> 00:43:22,750
+The request history shows the approval.
+
+213
+00:43:23,100 --> 00:43:31,600
+The addendum record shows the contract change.
+
+214
+00:43:31,950 --> 00:43:40,450
+The rate history shows the rate change.
+
+215
+00:43:40,800 --> 00:43:49,300
+The release history shows the rule change.
+
+216
+00:43:49,650 --> 00:43:58,150
+The audit log shows the account and action.
+
+217
+00:43:58,500 --> 00:44:07,000
+To investigate a disputed figure, reproduce the filter, open the report preview and pick one row.
+
+218
+00:44:07,350 --> 00:44:15,850
+Open its source record.
+
+219
+00:44:16,200 --> 00:44:24,700
+Check the saved rate, the date and the check status.
+
+220
+00:44:25,050 --> 00:44:33,550
+Read the correction history.
+
+221
+00:44:33,900 --> 00:44:42,400
+Then record the finding with the record identifiers.
+
+222
+00:44:42,750 --> 00:44:51,250
+Legacy records may be marked needs verification.
+
+223
+00:44:51,600 --> 00:45:00,100
+They cannot be corrected through the normal flow, and they may lack a rate snapshot.
+
+224
+00:45:00,450 --> 00:45:08,950
+Verify the source document.
+
+225
+00:45:09,300 --> 00:45:17,800
+Do not use a legacy value as evidence of a rate.
+
+226
+00:45:18,150 --> 00:45:26,650
+Concurrent changes are rejected by the revision check.
+
+227
+00:45:27,000 --> 00:45:35,500
+Reload and reapply.
+
+228
+00:45:35,850 --> 00:45:44,350
+Never merge values between windows.
+
+229
+00:45:44,700 --> 00:45:53,200
+Run monthly consistency checks: negative balances, unbalanced meters, fuel splits, missing bands, missing rates, expired hires, open work orders and inactive administrators.
+
+230
+00:46:40,000 --> 00:46:48,500
+Back up the database, its write-ahead files, the attachments folder, the reference catalogs and the application source.
+
+231
+00:46:48,850 --> 00:46:57,350
+For a consistent backup, announce a short stop, stop the server, confirm the process ended, copy the whole data folder to a dated backup, restart and confirm sign-in and one record.
+
+232
+00:46:57,700 --> 00:47:06,200
+Do not copy only the main database file while the server runs.
+
+233
+00:47:06,550 --> 00:47:15,050
+The write-ahead file can hold the newest records.
+
+234
+00:47:15,400 --> 00:47:23,900
+Validate a backup by starting YOS with the copied data folder on a different port.
+
+235
+00:47:24,250 --> 00:47:32,750
+Sign in, open a recent record and a report, then stop the test server.
+
+236
+00:47:33,100 --> 00:47:41,600
+To restore a training database, stop the training server, copy the database and attachments into the training folder, start on the training port and confirm the records.
+
+237
+00:47:41,950 --> 00:47:50,450
+Attachments are files with database records.
+
+238
+00:47:50,800 --> 00:47:59,300
+Back up both.
+
+239
+00:47:59,650 --> 00:48:08,150
+A deleted file is removed from storage, but the audit entry remains.
+
+240
+00:48:08,500 --> 00:48:17,000
+For an application update, back up the data, read the update notes, stop the server, replace the application files, start, run the test suite and check the changed screens.
+
+241
+00:48:17,350 --> 00:48:25,850
+Keep the previous copy until acceptance.
+
+242
+00:48:26,200 --> 00:48:34,700
+Built-in tasks and external tasks are different.
+
+243
+00:48:35,050 --> 00:48:43,550
+Password reset is built in.
+
+244
+00:48:43,900 --> 00:48:52,400
+Backup scheduling, restore, monitoring and archiving are operating-system tasks.
+
+245
+00:51:00,000 --> 00:51:08,500
+Triage in order.
+
+246
+00:51:08,850 --> 00:51:17,350
+Identify the user, role and project.
+
+247
+00:51:17,700 --> 00:51:26,200
+Ask for the exact message and the record identifier.
+
+248
+00:51:26,550 --> 00:51:35,050
+Reproduce in the training database.
+
+249
+00:51:35,400 --> 00:51:43,900
+Read the server console.
+
+250
+00:51:44,250 --> 00:51:52,750
+Check the audit log.
+
+251
+00:51:53,100 --> 00:52:01,600
+Fix the configuration or the record, not the code.
+
+252
+00:52:01,950 --> 00:52:08,068
+The common failures are predictable.
+
+253
+00:52:08,418 --> 00:52:16,918
+The server does not start because of Node, port or data path.
+
+254
+00:52:17,268 --> 00:52:25,768
+Login fails because of a password or an inactive account.
+
+255
+00:52:26,118 --> 00:52:34,618
+A menu is missing because of a role.
+
+256
+00:52:34,968 --> 00:52:43,468
+A project is missing because of an assignment.
+
+257
+00:52:43,818 --> 00:52:52,318
+A save is rejected because another account saved first.
+
+258
+00:52:52,668 --> 00:53:01,168
+A request is stuck because no band matches.
+
+259
+00:53:01,518 --> 00:53:10,018
+A quotation cannot start because no release is effective.
+
+260
+00:53:10,368 --> 00:53:18,868
+A formula is rejected because of syntax, units or a missing variable.
+
+261
+00:53:19,218 --> 00:53:27,718
+A report total is wrong because of a filter or a missing rate.
+
+262
+00:53:28,068 --> 00:53:36,568
+Profit is blank because a cost is incomplete.
+
+263
+00:53:36,918 --> 00:53:45,418
+Fuel is unpriced because the receipt has no price.
+
+264
+00:53:45,768 --> 00:53:54,268
+An export fails because of a pop-up or download block.
+
+265
+00:53:54,618 --> 00:54:03,118
+Escalate to the development owner when a validated business rule is wrong, the failure repeats on a clean
+
+266
+00:54:03,468 --> 00:54:11,968
+test database, a migration fails, data is lost despite a validated backup, or a security rule is bypassed.
+
+267
+00:54:12,318 --> 00:54:20,818
+Do not patch the source during an operational incident.
+
+268
+00:54:21,168 --> 00:54:29,489
+Preserve the evidence and the database copy first.
+
+269
+00:54:30,000 --> 00:54:38,500
+You now know how to install, start, secure and maintain YOS, how to manage accounts and access, how to configure company rules, approvals and engineering calculations, and how to investigate and recover from problems.
+
+270
+00:54:38,850 --> 00:54:47,350
+Use the administrator quick guide.
+
+271
+00:54:47,700 --> 00:54:56,200
+Test every change in the isolated database.
+
+272
+00:54:56,550 --> 00:55:05,050
+Keep the operational data separate, and keep a validated backup.

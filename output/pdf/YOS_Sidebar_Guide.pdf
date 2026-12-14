@@ -1,0 +1,320 @@
+%PDF-1.4
+%YOS!
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 6 >>
+endobj
+4 0 obj
+<< /Length 1905 >>
+stream
+0.110 0.160 0.190 rg BT /F2 16 Tf 1 0 0 1 45.00 780.89 Tm (YAFRA) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 360.28 784.39 Tm (OPERATING SYSTEM / PHASE 1A) Tj ET
+0.640 0.780 0.090 RG 2 w 45.00 769.89 m 550.28 769.89 l S
+0.390 0.530 0.060 rg BT /F2 10 Tf 1 0 0 1 45.00 701.89 Tm (NAVIGATION REFERENCE) Tj ET
+0.110 0.160 0.190 rg BT /F2 38 Tf 1 0 0 1 45.00 634.89 Tm (YOS) Tj ET
+0.110 0.160 0.190 rg BT /F2 36 Tf 1 0 0 1 45.00 589.89 Tm (Sidebar Guide) Tj ET
+0.640 0.780 0.090 rg 45.00 557.89 95.00 7.00 re f
+0.320 0.390 0.420 rg BT /F1 15 Tf 1 0 0 1 45.00 508.89 Tm (A practical guide to each left-side menu, the records it) Tj ET
+0.320 0.390 0.420 rg BT /F1 15 Tf 1 0 0 1 45.00 487.89 Tm (contains, and the actions available to different roles.) Tj ET
+0.960 0.980 0.930 rg 45.00 290.89 505.28 132.00 re f
+0.110 0.160 0.190 rg BT /F2 10 Tf 1 0 0 1 63.00 395.89 Tm (HOW TO USE THIS GUIDE) Tj ET
+0.320 0.390 0.420 rg BT /F1 10 Tf 1 0 0 1 63.00 369.89 Tm (Start with the menu group, then use the item descriptions to find the right screen. Buttons and records) Tj ET
+0.320 0.390 0.420 rg BT /F1 10 Tf 1 0 0 1 63.00 354.89 Tm (depend on your account role and project assignments.) Tj ET
+0.320 0.390 0.420 rg BT /F1 10 Tf 1 0 0 1 63.00 326.89 Tm (Configuration has its own four-part menu for authority and cost, purchase approvals, revenue targets, and) Tj ET
+0.320 0.390 0.420 rg BT /F1 10 Tf 1 0 0 1 63.00 311.89 Tm (catalogs and rates.) Tj ET
+0.110 0.160 0.190 rg BT /F2 9 Tf 1 0 0 1 45.00 215.89 Tm (WORKSPACE  /  OPERATIONS  /  INSIGHT  /  ADMINISTRATION) Tj ET
+0.320 0.390 0.420 rg BT /F1 9 Tf 1 0 0 1 45.00 181.89 Tm (Edition: 12 December 2026  |  Local YOS application) Tj ET
+0.830 0.870 0.860 RG 0.6 w 45.00 43.00 m 550.28 43.00 l S
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 45.00 27.50 Tm (YOS Sidebar Guide) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 480.28 27.50 Tm (Page 1 of 6) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3389 >>
+stream
+0.110 0.160 0.190 rg BT /F2 13 Tf 1 0 0 1 45.00 801.89 Tm (YAFRA) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 369.28 804.39 Tm (OPERATING SYSTEM  /  SIDEBAR GUIDE) Tj ET
+0.640 0.780 0.090 RG 2 w 45.00 792.89 m 550.28 792.89 l S
+0.390 0.530 0.060 rg BT /F2 8.5 Tf 1 0 0 1 45.00 768.39 Tm (WORKSPACE) Tj ET
+0.110 0.160 0.190 rg BT /F2 18 Tf 1 0 0 1 45.00 741.89 Tm (Start and manage projects) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 45.00 721.39 Tm (The top of the sidebar gives a company or assigned-project view before you move into daily operations.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 606.89 505.28 99.00 re B
+0.640 0.780 0.090 rg 45.00 606.89 3.00 99.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 684.89 Tm (01) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 683.89 Tm (Overview) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 665.39 Tm (The landing dashboard for a quick view of projects and current work.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 650.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 650.39 Tm (Project and financial summary cards, progress and activity views, and current action indicators derived) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 639.39 Tm (from saved records.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 624.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 624.39 Tm (Checking what needs attention before opening a source record or detailed report.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 487.89 505.28 110.00 re B
+0.640 0.780 0.090 rg 45.00 487.89 3.00 110.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 576.89 Tm (02) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 575.89 Tm (Projects) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 557.39 Tm (The project register and contract source for operations and reporting.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 542.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 542.39 Tm (Project status and assignments, category and scope, contract dates and terms, BOQ lines with) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 531.39 Tm (specifications, responsibility and supply matrices, approved changes, progress, and project files.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 516.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 516.39 Tm (Registering an active project when your role is configured to do so; reviewing BOQ execution; making) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 505.39 Tm (reasoned corrections and approved amendments.) Tj ET
+0.960 0.980 0.930 rg 45.00 439.89 505.28 39.00 re f
+0.470 0.570 0.590 rg 45.00 439.89 3.00 39.00 re f
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 57.00 462.39 Tm (Project access. Technical Director, General Manager and Superadministrator have company-wide project visibility. Other users) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 57.00 451.39 Tm (see assigned or explicitly granted projects, with limited related views needed for their workflow.) Tj ET
+0.830 0.870 0.860 RG 0.6 w 45.00 43.00 m 550.28 43.00 l S
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 45.00 27.50 Tm (YOS Sidebar Guide) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 480.28 27.50 Tm (Page 2 of 6) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 5663 >>
+stream
+0.110 0.160 0.190 rg BT /F2 13 Tf 1 0 0 1 45.00 801.89 Tm (YAFRA) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 369.28 804.39 Tm (OPERATING SYSTEM  /  SIDEBAR GUIDE) Tj ET
+0.640 0.780 0.090 RG 2 w 45.00 792.89 m 550.28 792.89 l S
+0.390 0.530 0.060 rg BT /F2 8.5 Tf 1 0 0 1 45.00 768.39 Tm (OPERATIONS) Tj ET
+0.110 0.160 0.190 rg BT /F2 18 Tf 1 0 0 1 45.00 741.89 Tm (Record the work) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 45.00 721.39 Tm (These screens hold the source transactions used by project progress, cost and performance reports.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 595.89 505.28 110.00 re B
+0.640 0.780 0.090 rg 45.00 595.89 3.00 110.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 684.89 Tm (03) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 683.89 Tm (Requests) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 665.39 Tm (Submit and follow Civil, Mechanical and Supply requests.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 650.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 650.39 Tm (Request categories, item lines and estimates, project or equipment links, status, review comments, Supply) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 639.39 Tm (prices, purchase approval steps and processing history.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 624.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 624.39 Tm (Submitting needs, reviewing or returning them, pricing items, approving an assigned purchase step, and) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 613.39 Tm (tracking fulfillment.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 487.89 505.28 99.00 re B
+0.640 0.780 0.090 rg 45.00 487.89 3.00 99.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 565.89 Tm (04) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 564.89 Tm (Pile & tie-back) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 546.39 Tm (Detailed field sheets linked to project execution.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 531.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 531.39 Tm (Pile and tie-back record forms, measured or observed field details, record numbers, project and date) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 520.39 Tm (links, and management checks.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 505.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 505.39 Tm (Capturing technical field evidence separately from the daily BOQ quantity log.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 368.89 505.28 110.00 re B
+0.640 0.780 0.090 rg 45.00 368.89 3.00 110.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 457.89 Tm (05) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 456.89 Tm (Civil daily log) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 438.39 Tm (The Site Engineer's daily execution source.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 423.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 423.39 Tm (BOQ quantities, manpower and hours, equipment, material movements, fuel, site expenses, constraints,) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 412.39 Tm (safety and quality events, check status and correction history.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 397.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 397.39 Tm (Recording active-project work, then having the Project Manager or Coordinator check the saved report.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 271.89 505.28 88.00 re B
+0.640 0.780 0.090 rg 45.00 271.89 3.00 88.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 338.89 Tm (06) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 337.89 Tm (Equipment) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 319.39 Tm (The asset register for Mechanical operations.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 304.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 304.39 Tm (Equipment type, ownership, project assignment, initial meter and rental terms where applicable.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 289.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 289.39 Tm (Registering verified assets before they appear in Mechanical daily reports and cost calculations.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 163.89 505.28 99.00 re B
+0.640 0.780 0.090 rg 45.00 163.89 3.00 99.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 241.89 Tm (07) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 240.89 Tm (Maintenance) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 222.39 Tm (Work orders for faults, repairs and return to service.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 207.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 207.39 Tm (Fault code, event times, equipment link, spare-part request link, labour, cause, approval, down hours and) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 196.39 Tm (closeout history.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 181.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 181.39 Tm (Tracking repair work and recording labour cost once on the work order.) Tj ET
+0.830 0.870 0.860 RG 0.6 w 45.00 43.00 m 550.28 43.00 l S
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 45.00 27.50 Tm (YOS Sidebar Guide) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 480.28 27.50 Tm (Page 3 of 6) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 2792 >>
+stream
+0.110 0.160 0.190 rg BT /F2 13 Tf 1 0 0 1 45.00 801.89 Tm (YAFRA) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 369.28 804.39 Tm (OPERATING SYSTEM  /  SIDEBAR GUIDE) Tj ET
+0.640 0.780 0.090 RG 2 w 45.00 792.89 m 550.28 792.89 l S
+0.390 0.530 0.060 rg BT /F2 8.5 Tf 1 0 0 1 45.00 768.39 Tm (OPERATIONS) Tj ET
+0.110 0.160 0.190 rg BT /F2 18 Tf 1 0 0 1 45.00 741.89 Tm (Record the work \(continued\)) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 45.00 721.39 Tm (These screens hold the source transactions used by project progress, cost and performance reports.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 606.89 505.28 99.00 re B
+0.640 0.780 0.090 rg 45.00 606.89 3.00 99.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 684.89 Tm (08) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 683.89 Tm (Mechanical log) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 665.39 Tm (Meter-balanced equipment reporting by day.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 650.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 650.39 Tm (Operating, idle, down and standby hours, sequential meter readings, operator, fuel by BOQ activity,) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 639.39 Tm (production, direct operating costs, check status and corrections.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 624.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 624.39 Tm (Recording equipment use and the charge or income derived from saved rates and approved rental terms.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 498.89 505.28 99.00 re B
+0.640 0.780 0.090 rg 45.00 498.89 3.00 99.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 576.89 Tm (09) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 575.89 Tm (Production standards) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 557.39 Tm (Effective-dated output benchmarks for equipment types.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 542.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 542.39 Tm (Metric, unit, standard output per operating hour, effective date and prior versions.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 527.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 527.39 Tm (Comparing actual production with the standard that applied on the report date. Mechanical Manager, TD,) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 516.39 Tm (GM and Superadministrator can add standards.) Tj ET
+0.830 0.870 0.860 RG 0.6 w 45.00 43.00 m 550.28 43.00 l S
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 45.00 27.50 Tm (YOS Sidebar Guide) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 480.28 27.50 Tm (Page 4 of 6) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 4213 >>
+stream
+0.110 0.160 0.190 rg BT /F2 13 Tf 1 0 0 1 45.00 801.89 Tm (YAFRA) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 369.28 804.39 Tm (OPERATING SYSTEM  /  SIDEBAR GUIDE) Tj ET
+0.640 0.780 0.090 RG 2 w 45.00 792.89 m 550.28 792.89 l S
+0.390 0.530 0.060 rg BT /F2 8.5 Tf 1 0 0 1 45.00 768.39 Tm (INSIGHT) Tj ET
+0.110 0.160 0.190 rg BT /F2 18 Tf 1 0 0 1 45.00 741.89 Tm (Review and explain results) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 45.00 721.39 Tm (Insight screens read source records. They support investigation, reporting and cost review.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 606.89 505.28 99.00 re B
+0.640 0.780 0.090 rg 45.00 606.89 3.00 99.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 684.89 Tm (10) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 683.89 Tm (HSE & quality) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 665.39 Tm (A register built from Civil daily site events.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 650.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 650.39 Tm (Safety observations, incidents, near misses, quality inspections and nonconformities, including) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 639.39 Tm (parent-log check status and linked evidence.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 624.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 624.39 Tm (Filtering and exporting safety and quality activity without duplicating the original daily record.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 498.89 505.28 99.00 re B
+0.640 0.780 0.090 rg 45.00 498.89 3.00 99.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 576.89 Tm (11) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 575.89 Tm (Reports) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 557.39 Tm (Preview and export operational and financial views.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 542.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 542.39 Tm (Daily, weekly, monthly, annual and custom-period views; project, wing, work type, equipment and) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 531.39 Tm (check-status filters; Civil, Mechanical, fuel, cost, performance and project-closing detail.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 516.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 516.39 Tm (Comparing source-ledger totals, exporting filtered Excel data, or opening the browser print/PDF view.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 379.89 505.28 110.00 re B
+0.640 0.780 0.090 rg 45.00 379.89 3.00 110.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 468.89 Tm (12) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 467.89 Tm (Indirect costs) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 449.39 Tm (Company or project-attributed overhead records.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 434.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 434.39 Tm (Configured cost heads, dated actual cost entries, references, amounts and optional project attribution.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 419.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 419.39 Tm (Reviewing actual overhead and entering cost records when authorized. Unallocated company costs are) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 408.39 Tm (not silently assigned to projects.) Tj ET
+0.960 0.980 0.930 rg 45.00 331.89 505.28 39.00 re f
+0.470 0.570 0.590 rg 45.00 331.89 3.00 39.00 re f
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 57.00 354.39 Tm (Report caution. Reports derive from the latest saved source data. Missing prices, unallocated costs or unchecked logs can) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 57.00 343.39 Tm (affect totals; a closing report does not certify a project for closeout.) Tj ET
+0.830 0.870 0.860 RG 0.6 w 45.00 43.00 m 550.28 43.00 l S
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 45.00 27.50 Tm (YOS Sidebar Guide) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 480.28 27.50 Tm (Page 5 of 6) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 4919 >>
+stream
+0.110 0.160 0.190 rg BT /F2 13 Tf 1 0 0 1 45.00 801.89 Tm (YAFRA) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 369.28 804.39 Tm (OPERATING SYSTEM  /  SIDEBAR GUIDE) Tj ET
+0.640 0.780 0.090 RG 2 w 45.00 792.89 m 550.28 792.89 l S
+0.390 0.530 0.060 rg BT /F2 8.5 Tf 1 0 0 1 45.00 768.39 Tm (ADMINISTRATION) Tj ET
+0.110 0.160 0.190 rg BT /F2 18 Tf 1 0 0 1 45.00 741.89 Tm (Control the system) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 45.00 721.39 Tm (These screens are for Technical Director, General Manager and Superadministrator accounts. The underlying role, not a) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 45.00 708.39 Tm (display label, determines authority.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 541.89 505.28 151.00 re B
+0.640 0.780 0.090 rg 45.00 541.89 3.00 151.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 671.89 Tm (13) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 670.89 Tm (Configuration) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 652.39 Tm (Company-wide rules and maintained reference data, now grouped into four sections.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 637.39 Tm (Authority & cost) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 637.39 Tm (Project creator, contract-change approver, equipment income roles, idle rate, rental handling, overhead,) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 626.39 Tm (fuel and schedule thresholds, alerts and maintenance fault codes.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 611.39 Tm (Purchase approvals) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 611.39 Tm (Wing and request category, amount or significance bands, ordered role or named-user steps, and) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 600.39 Tm (substitute roles.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 585.39 Tm (Revenue targets) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 585.39 Tm (Weekly, monthly and annual ETB target schedules.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 570.39 Tm (Catalogs & rates) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 570.39 Tm (Work types, trades, materials, equipment, request categories, responsibility and supply items, plus) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 559.39 Tm (effective-dated source rates and change history.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 433.89 505.28 99.00 re B
+0.640 0.780 0.090 rg 45.00 433.89 3.00 99.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 511.89 Tm (14) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 510.89 Tm (Audit log) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 492.39 Tm (Read-only history of actions and configuration changes.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 477.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 477.39 Tm (The latest 250 audit entries, searchable by person, role, action or record, with detail and Excel export.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 462.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 462.39 Tm (Tracing who created or changed records and when.) Tj ET
+1.000 1.000 1.000 rg 0.840 0.880 0.860 RG 45.00 325.89 505.28 99.00 re B
+0.640 0.780 0.090 rg 45.00 325.89 3.00 99.00 re f
+0.440 0.580 0.050 rg BT /F2 9 Tf 1 0 0 1 57.00 403.89 Tm (15) Tj ET
+0.110 0.160 0.190 rg BT /F2 12 Tf 1 0 0 1 85.00 402.89 Tm (User accounts) Tj ET
+0.320 0.390 0.420 rg BT /F1 9.5 Tf 1 0 0 1 57.00 384.39 Tm (Account administration and project access.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 369.39 Tm (Contains) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 369.39 Tm (Create account, role selection, active/inactive status, password setup status, one-time password reset,) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 358.39 Tm (custom roles and explicit project grants.) Tj ET
+0.110 0.160 0.190 rg BT /F2 8.5 Tf 1 0 0 1 57.00 343.39 Tm (Use it for) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 148.00 343.39 Tm (Adding users, resetting credentials, deactivating eligible accounts and granting project visibility.) Tj ET
+0.960 0.980 0.930 rg 45.00 277.89 505.28 39.00 re f
+0.470 0.570 0.590 rg 45.00 277.89 3.00 39.00 re f
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 57.00 300.39 Tm (Superadministrator role. TD or GM can create the first Superadministrator. Once one exists, only a signed-in Superadministrator) Tj ET
+0.320 0.390 0.420 rg BT /F1 8.5 Tf 1 0 0 1 57.00 289.39 Tm (can create another. A restricted choice is shown as disabled in the account Role list with an explanation.) Tj ET
+0.830 0.870 0.860 RG 0.6 w 45.00 43.00 m 550.28 43.00 l S
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 45.00 27.50 Tm (YOS Sidebar Guide) Tj ET
+0.320 0.390 0.420 rg BT /F1 7.5 Tf 1 0 0 1 480.28 27.50 Tm (Page 6 of 6) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000304 00000 n 
+0000002260 00000 n 
+0000002402 00000 n 
+0000005842 00000 n 
+0000005984 00000 n 
+0000011698 00000 n 
+0000011840 00000 n 
+0000014684 00000 n 
+0000014828 00000 n 
+0000019093 00000 n 
+0000019237 00000 n 
+0000024208 00000 n 
+0000024352 00000 n 
+trailer
+<< /Size 17 /Root 16 0 R >>
+startxref
+24402
+%%EOF
